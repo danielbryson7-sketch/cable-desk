@@ -1,7 +1,7 @@
 {
   "meta": {
     "symbol": "GBP/USD",
-    "updatedAt": "2026-12-04T22:22:16.046924-06:00",
+    "updatedAt": "2026-12-07T00:40:05.213913-06:00",
     "timezone": "America/Chicago",
     "priceSource": "Yahoo Finance indicative GBPUSD=X",
     "calendarSource": "Forex Factory public weekly calendar",
@@ -9,8 +9,8 @@
     "checkpoint": "refresh"
   },
   "quote": {
-    "price": 1.298836,
-    "asOf": 1796423100
+    "price": 1.299005,
+    "asOf": 1796625550
   },
   "previousMonth": {
     "start": "2026-11-01",
@@ -24,65 +24,65 @@
     "direction": "bearish"
   },
   "lastWeek": {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
-    "open": 1.309672,
-    "high": 1.314319,
-    "low": 1.301321,
-    "close": 1.310736,
-    "midpoint": 1.30782,
-    "rangePips": 130.0,
-    "direction": "bullish"
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "open": 1.309535,
+    "high": 1.309535,
+    "low": 1.29199,
+    "close": 1.29658,
+    "midpoint": 1.300762,
+    "rangePips": 175.4,
+    "direction": "bearish"
   },
   "priorDay": {
-    "date": "2026-12-03",
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "o": 1.301541,
-    "h": 1.301744,
-    "l": 1.295404,
-    "c": 1.301727,
-    "open": 1.301541,
-    "high": 1.301744,
-    "low": 1.295404,
-    "close": 1.301727,
-    "midpoint": 1.298574,
-    "rangePips": 63.4,
+    "date": "2026-12-04",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "o": 1.296546,
+    "h": 1.30083,
+    "l": 1.29199,
+    "c": 1.29658,
+    "open": 1.296546,
+    "high": 1.30083,
+    "low": 1.29199,
+    "close": 1.29658,
+    "midpoint": 1.29641,
+    "rangePips": 88.4,
     "direction": "bullish"
   },
   "fourHour": {
-    "start": "2026-12-04T16:00:00-05:00",
-    "end": "2026-12-04T20:00:00-05:00",
-    "open": 1.299106,
-    "high": 1.299123,
-    "low": 1.298617,
-    "close": 1.298836,
-    "midpoint": 1.29887,
-    "rangePips": 5.1,
+    "start": "2026-12-06T20:00:00-05:00",
+    "end": "2026-12-07T00:00:00-05:00",
+    "open": 1.2986,
+    "high": 1.299444,
+    "low": 1.297724,
+    "close": 1.298162,
+    "midpoint": 1.298584,
+    "rangePips": 17.2,
     "direction": "bearish"
   },
   "oneHour": {
-    "start": "2026-12-04T22:00:00+00:00",
-    "end": "2026-12-04T23:00:00+00:00",
-    "open": 1.298836,
-    "high": 1.298836,
-    "low": 1.298836,
-    "close": 1.298836,
-    "midpoint": 1.298836,
-    "rangePips": 0.0,
-    "direction": "bearish"
+    "start": "2026-12-07T05:00:00+00:00",
+    "end": "2026-12-07T06:00:00+00:00",
+    "open": 1.298196,
+    "high": 1.298904,
+    "low": 1.298179,
+    "close": 1.298617,
+    "midpoint": 1.298542,
+    "rangePips": 7.3,
+    "direction": "bullish"
   },
   "bias": {
-    "direction": "Neutral",
-    "score": -1,
+    "direction": "Bearish",
+    "score": -7,
     "maxScore": 15,
     "confidence": "event-risk",
-    "newsRisk": "high",
-    "draw": "Prior-day high",
-    "drawPrice": 1.301744,
-    "invalidation": 1.30782,
-    "confirmation": "Wait for one side to be swept; the reclaim and displacement define direction",
-    "location": "Higher timeframes disagree",
+    "newsRisk": "medium",
+    "draw": "Prior-day low",
+    "drawPrice": 1.29199,
+    "invalidation": 1.30083,
+    "confirmation": "Sweep buy-side liquidity, reject it, then print bearish 5m displacement",
+    "location": "Weekly discount: do not chase shorts",
     "stack": [
       {
         "label": "Previous month",
@@ -93,75 +93,99 @@
       },
       {
         "label": "Previous week",
-        "direction": "bullish",
+        "direction": "bearish",
         "weight": 4,
-        "range": "1.3013\u20131.3143",
-        "close": 1.310736
+        "range": "1.2920\u20131.3095",
+        "close": 1.29658
       },
       {
         "label": "Prior day",
         "direction": "bullish",
         "weight": 3,
-        "range": "1.2954\u20131.3017",
-        "close": 1.301727
+        "range": "1.2920\u20131.3008",
+        "close": 1.29658
       },
       {
         "label": "Completed 4H",
         "direction": "bearish",
         "weight": 2,
-        "range": "1.2986\u20131.2991",
-        "close": 1.298836
+        "range": "1.2977\u20131.2994",
+        "close": 1.298162
       },
       {
         "label": "Completed 1H",
-        "direction": "bearish",
+        "direction": "bullish",
         "weight": 1,
-        "range": "1.2988\u20131.2988",
-        "close": 1.298836
+        "range": "1.2982\u20131.2989",
+        "close": 1.298617
       }
     ],
     "todayEventCount": 6,
-    "disruptiveEventCount": 5,
+    "disruptiveEventCount": 1,
     "method": "Monthly \u2192 weekly \u2192 daily \u2192 4H \u2192 1H narrative; Asia supplies the intraday manipulation map and 5m confirms execution."
   },
   "sessions": {
-    "tradeDate": "2026-12-05",
+    "tradeDate": "2026-12-07",
     "asia": {
       "name": "Asian range",
-      "start": "2026-12-04T20:00:00-05:00",
-      "end": "2026-12-05T00:00:00-05:00",
-      "complete": false
+      "start": "2026-12-06T20:00:00-05:00",
+      "end": "2026-12-07T00:00:00-05:00",
+      "open": 1.2986,
+      "high": 1.299444,
+      "low": 1.297724,
+      "midpoint": 1.298584,
+      "close": 1.298162,
+      "rangePips": 17.2,
+      "complete": true,
+      "count": 48,
+      "quality": "clean",
+      "qualityNote": "Compact accumulation range; suitable for watching a one-sided raid.",
+      "midnightOpen": 1.298196
     },
     "london": {
       "name": "London kill zone",
-      "start": "2026-12-05T02:00:00-05:00",
-      "end": "2026-12-05T05:00:00-05:00",
-      "complete": false
+      "start": "2026-12-07T02:00:00-05:00",
+      "end": "2026-12-07T05:00:00-05:00",
+      "complete": false,
+      "sweptAsiaHigh": false,
+      "sweptAsiaLow": false,
+      "firstSweep": null
     },
     "newYork": {
       "name": "New York AM",
-      "start": "2026-12-05T07:00:00-05:00",
-      "end": "2026-12-05T10:00:00-05:00",
+      "start": "2026-12-07T07:00:00-05:00",
+      "end": "2026-12-07T10:00:00-05:00",
       "complete": false
     },
     "playbook": {
-      "state": "Awaiting Asian range",
-      "steps": []
+      "state": "Bearish AMD watch",
+      "verdict": "Prefer an Asian-high raid and rejection before expansion lower.",
+      "expectedRaid": "Asian high",
+      "firstTarget": "Asian low",
+      "firstTargetPrice": 1.297724,
+      "direction": "bearish",
+      "steps": [
+        "Liquidity condition: watch Asian high.",
+        "Confirmation: require a bearish 5m displacement and market-structure shift back through the range.",
+        "Distribution: use Asian low as the first objective, then the higher-timeframe draw.",
+        "Flip condition: the expected raid fails to reclaim and price accepts beyond the opposite side."
+      ],
+      "noTradeIf": "Both Asian edges are swept, price never reclaims the raided edge, or high-impact news is imminent."
     }
   },
   "btmm": {
     "separateMethod": "Steve Mauro BTMM observation layer; it does not alter the ICT score.",
-    "expectedPattern": "M or W after the first stop hunt",
+    "expectedPattern": "M / Half Batman above ARH",
     "pattern": {
       "name": "M pattern",
       "shape": "M",
       "direction": "bearish",
-      "status": "confirmed",
-      "firstExtreme": 1.299663,
-      "secondExtreme": 1.299545,
-      "apex": 1.298971,
-      "gapPips": 1.2,
-      "at": 1796417100,
+      "status": "forming",
+      "firstExtreme": 1.298499,
+      "secondExtreme": 1.298347,
+      "apex": 1.297724,
+      "gapPips": 1.5,
+      "at": 1796612700,
       "rule": "Two swing extremes 6\u201348 candles apart; Half Batman misses the first extreme by 5\u201312 pips; confirmation requires an apex close."
     },
     "asiaStopHunt": "None recorded",
@@ -174,21 +198,21 @@
       "note": "Mechanical observation bands, not an assertion that price must reverse at Level 3."
     },
     "adr": {
-      "averagePips": 59.2,
-      "usedPips": 0,
-      "usedPercent": 0.0
+      "averagePips": 68.8,
+      "usedPips": 12.8,
+      "usedPercent": 18.6
     },
     "emas": {
-      "ema13": 1.29887,
-      "ema50": 1.299093,
-      "mayo200": 1.297957,
-      "alignment": "bearish",
-      "mayoDistancePips": 8.8,
+      "ema13": 1.298951,
+      "ema50": 1.298683,
+      "mayo200": 1.298288,
+      "alignment": "bullish",
+      "mayoDistancePips": 7.2,
       "recentMayoTouch": false
     },
     "tdiProxy": {
-      "rsi13": 43.3,
-      "signal2": 43.3,
+      "rsi13": 58.0,
+      "signal2": 59.2,
       "state": "mixed",
       "note": "Transparent RSI-13 / 2-period signal proxy; not a proprietary TDI feed."
     },
@@ -199,10 +223,46 @@
     }
   },
   "dayStory": {
-    "status": "waiting",
-    "headline": "Waiting for the Asian range",
-    "summary": "The rolling account begins when the 20:00 New York candle opens.",
-    "timeline": []
+    "status": "live",
+    "headline": "Price is rotating back inside Asia",
+    "summary": "From the Asian open, GBP/USD is +4.0 pips. From the midnight open, it is +8.1 pips and currently sits inside the upper half of Asia. The live ICT reading is bearish; the BTMM scanner shows m pattern (forming).",
+    "asOf": "2026-12-07T01:39:10-05:00",
+    "metrics": {
+      "sinceAsiaPips": 4.0,
+      "sinceMidnightPips": 8.1,
+      "high": 1.299461,
+      "highAt": "2026-12-07T01:25:00-05:00",
+      "low": 1.297724,
+      "lowAt": "2026-12-06T21:50:00-05:00",
+      "currentRelation": "inside the upper half of Asia"
+    },
+    "timeline": [
+      {
+        "title": "Asian range",
+        "time": "20:00\u201300:00 NY",
+        "status": "complete",
+        "open": 1.2986,
+        "high": 1.299444,
+        "low": 1.297724,
+        "close": 1.298246,
+        "rangePips": 17.2,
+        "movePips": -3.5,
+        "text": "Price fell 3.5 pips from 1.2986 to 1.2982; the phase covered 17.2 pips. It did not clear an Asian edge. It ended inside the lower half of Asia."
+      },
+      {
+        "title": "Midnight handoff",
+        "time": "00:00\u201302:00 NY",
+        "status": "live",
+        "open": 1.298196,
+        "high": 1.299461,
+        "low": 1.298179,
+        "close": 1.299005,
+        "rangePips": 12.8,
+        "movePips": 8.1,
+        "text": "Price rose 8.1 pips from 1.2982 to 1.2990; the phase covered 12.8 pips. It traded through Asian high. It ended inside the upper half of Asia."
+      }
+    ],
+    "method": "Deterministic five-minute candle summary from 20:00 New York through the latest available candle; no AI generation is used during refreshes."
   },
   "forecastAudit": null,
   "forecastStats": {
@@ -232,628 +292,97 @@
     {
       "key": "PWH",
       "label": "Previous week high",
-      "price": 1.314319,
+      "price": 1.309535,
       "side": "buy",
       "group": "htf"
     },
     {
       "key": "PWL",
       "label": "Previous week low",
-      "price": 1.301321,
+      "price": 1.29199,
       "side": "sell",
       "group": "htf"
     },
     {
       "key": "PWM",
       "label": "Previous week midpoint",
-      "price": 1.30782,
+      "price": 1.300762,
       "side": "mid",
       "group": "htf"
     },
     {
       "key": "PDH",
       "label": "Prior-day high",
-      "price": 1.301744,
+      "price": 1.30083,
       "side": "buy",
       "group": "both"
     },
     {
       "key": "PDL",
       "label": "Prior-day low",
-      "price": 1.295404,
+      "price": 1.29199,
       "side": "sell",
       "group": "both"
     },
     {
+      "key": "ARH",
+      "label": "Asian range high",
+      "price": 1.299444,
+      "side": "buy",
+      "group": "session"
+    },
+    {
+      "key": "AREQ",
+      "label": "Asian equilibrium",
+      "price": 1.298584,
+      "side": "mid",
+      "group": "session"
+    },
+    {
+      "key": "ARL",
+      "label": "Asian range low",
+      "price": 1.297724,
+      "side": "sell",
+      "group": "session"
+    },
+    {
+      "key": "MO",
+      "label": "Midnight open",
+      "price": 1.298196,
+      "side": "open",
+      "group": "session"
+    },
+    {
+      "key": "TGT",
+      "label": "Asian low",
+      "price": 1.297724,
+      "side": "sell",
+      "group": "session",
+      "focus": true
+    },
+    {
       "key": "EMA13",
       "label": "BTMM fast EMA",
-      "price": 1.29887,
+      "price": 1.298951,
       "side": "buy",
       "group": "btmm"
     },
     {
       "key": "EMA50",
       "label": "BTMM 50 EMA",
-      "price": 1.299093,
+      "price": 1.298683,
       "side": "mid",
       "group": "btmm"
     },
     {
       "key": "MAYO",
       "label": "BTMM 200 EMA",
-      "price": 1.297957,
+      "price": 1.298288,
       "side": "open",
       "group": "btmm"
     }
   ],
   "candles": [
-    {
-      "t": 1796250600,
-      "o": 1.301338,
-      "h": 1.301406,
-      "l": 1.301321,
-      "c": 1.301355
-    },
-    {
-      "t": 1796250900,
-      "o": 1.301422,
-      "h": 1.301507,
-      "l": 1.301338,
-      "c": 1.301422
-    },
-    {
-      "t": 1796251200,
-      "o": 1.30149,
-      "h": 1.301541,
-      "l": 1.301372,
-      "c": 1.301473
-    },
-    {
-      "t": 1796251500,
-      "o": 1.301592,
-      "h": 1.301592,
-      "l": 1.301473,
-      "c": 1.301524
-    },
-    {
-      "t": 1796251800,
-      "o": 1.30149,
-      "h": 1.301524,
-      "l": 1.301406,
-      "c": 1.30149
-    },
-    {
-      "t": 1796252100,
-      "o": 1.301406,
-      "h": 1.301524,
-      "l": 1.301406,
-      "c": 1.301524
-    },
-    {
-      "t": 1796252400,
-      "o": 1.301304,
-      "h": 1.301389,
-      "l": 1.30127,
-      "c": 1.30127
-    },
-    {
-      "t": 1796252700,
-      "o": 1.301219,
-      "h": 1.301473,
-      "l": 1.301219,
-      "c": 1.301473
-    },
-    {
-      "t": 1796253000,
-      "o": 1.301355,
-      "h": 1.301406,
-      "l": 1.301355,
-      "c": 1.301372
-    },
-    {
-      "t": 1796253300,
-      "o": 1.301389,
-      "h": 1.301422,
-      "l": 1.301355,
-      "c": 1.301355
-    },
-    {
-      "t": 1796253600,
-      "o": 1.301389,
-      "h": 1.301541,
-      "l": 1.301389,
-      "c": 1.301541
-    },
-    {
-      "t": 1796253900,
-      "o": 1.301541,
-      "h": 1.301541,
-      "l": 1.301422,
-      "c": 1.301473
-    },
-    {
-      "t": 1796254200,
-      "o": 1.301473,
-      "h": 1.301693,
-      "l": 1.301473,
-      "c": 1.301575
-    },
-    {
-      "t": 1796254500,
-      "o": 1.301575,
-      "h": 1.301829,
-      "l": 1.301575,
-      "c": 1.301829
-    },
-    {
-      "t": 1796254800,
-      "o": 1.301812,
-      "h": 1.301812,
-      "l": 1.301677,
-      "c": 1.301677
-    },
-    {
-      "t": 1796255100,
-      "o": 1.301693,
-      "h": 1.301693,
-      "l": 1.301575,
-      "c": 1.301626
-    },
-    {
-      "t": 1796255400,
-      "o": 1.301609,
-      "h": 1.301693,
-      "l": 1.30149,
-      "c": 1.301693
-    },
-    {
-      "t": 1796255700,
-      "o": 1.301761,
-      "h": 1.301812,
-      "l": 1.301677,
-      "c": 1.301677
-    },
-    {
-      "t": 1796256000,
-      "o": 1.301609,
-      "h": 1.301609,
-      "l": 1.301473,
-      "c": 1.301473
-    },
-    {
-      "t": 1796256300,
-      "o": 1.301541,
-      "h": 1.301575,
-      "l": 1.301473,
-      "c": 1.301473
-    },
-    {
-      "t": 1796256600,
-      "o": 1.301439,
-      "h": 1.301439,
-      "l": 1.301202,
-      "c": 1.301219
-    },
-    {
-      "t": 1796256900,
-      "o": 1.301152,
-      "h": 1.301185,
-      "l": 1.301118,
-      "c": 1.301168
-    },
-    {
-      "t": 1796257200,
-      "o": 1.301152,
-      "h": 1.301202,
-      "l": 1.301084,
-      "c": 1.301084
-    },
-    {
-      "t": 1796257500,
-      "o": 1.301033,
-      "h": 1.301084,
-      "l": 1.301016,
-      "c": 1.301084
-    },
-    {
-      "t": 1796257800,
-      "o": 1.301033,
-      "h": 1.301067,
-      "l": 1.300847,
-      "c": 1.300847
-    },
-    {
-      "t": 1796258100,
-      "o": 1.300881,
-      "h": 1.300898,
-      "l": 1.300762,
-      "c": 1.300898
-    },
-    {
-      "t": 1796258400,
-      "o": 1.300915,
-      "h": 1.300948,
-      "l": 1.300915,
-      "c": 1.300948
-    },
-    {
-      "t": 1796258700,
-      "o": 1.300881,
-      "h": 1.300915,
-      "l": 1.300847,
-      "c": 1.300847
-    },
-    {
-      "t": 1796259000,
-      "o": 1.300864,
-      "h": 1.300864,
-      "l": 1.300728,
-      "c": 1.300779
-    },
-    {
-      "t": 1796259300,
-      "o": 1.300678,
-      "h": 1.300678,
-      "l": 1.300475,
-      "c": 1.300542
-    },
-    {
-      "t": 1796259600,
-      "o": 1.300424,
-      "h": 1.300458,
-      "l": 1.300339,
-      "c": 1.300339
-    },
-    {
-      "t": 1796259900,
-      "o": 1.300289,
-      "h": 1.300289,
-      "l": 1.299748,
-      "c": 1.299951
-    },
-    {
-      "t": 1796260200,
-      "o": 1.299951,
-      "h": 1.299951,
-      "l": 1.299495,
-      "c": 1.299562
-    },
-    {
-      "t": 1796260500,
-      "o": 1.299782,
-      "h": 1.299782,
-      "l": 1.29963,
-      "c": 1.299782
-    },
-    {
-      "t": 1796260800,
-      "o": 1.299782,
-      "h": 1.299866,
-      "l": 1.299782,
-      "c": 1.299815
-    },
-    {
-      "t": 1796261100,
-      "o": 1.299815,
-      "h": 1.299815,
-      "l": 1.299579,
-      "c": 1.299748
-    },
-    {
-      "t": 1796261400,
-      "o": 1.299917,
-      "h": 1.300035,
-      "l": 1.299815,
-      "c": 1.299815
-    },
-    {
-      "t": 1796261700,
-      "o": 1.299798,
-      "h": 1.299798,
-      "l": 1.29963,
-      "c": 1.299714
-    },
-    {
-      "t": 1796262000,
-      "o": 1.299663,
-      "h": 1.299782,
-      "l": 1.299646,
-      "c": 1.299646
-    },
-    {
-      "t": 1796262300,
-      "o": 1.299646,
-      "h": 1.299646,
-      "l": 1.299444,
-      "c": 1.299579
-    },
-    {
-      "t": 1796262600,
-      "o": 1.299495,
-      "h": 1.299714,
-      "l": 1.299495,
-      "c": 1.299714
-    },
-    {
-      "t": 1796262900,
-      "o": 1.299798,
-      "h": 1.299917,
-      "l": 1.299798,
-      "c": 1.299883
-    },
-    {
-      "t": 1796263200,
-      "o": 1.299832,
-      "h": 1.299883,
-      "l": 1.299832,
-      "c": 1.299832
-    },
-    {
-      "t": 1796263500,
-      "o": 1.299798,
-      "h": 1.299934,
-      "l": 1.299798,
-      "c": 1.299832
-    },
-    {
-      "t": 1796263800,
-      "o": 1.29968,
-      "h": 1.29968,
-      "l": 1.299545,
-      "c": 1.299562
-    },
-    {
-      "t": 1796264100,
-      "o": 1.299461,
-      "h": 1.299461,
-      "l": 1.298668,
-      "c": 1.298668
-    },
-    {
-      "t": 1796264400,
-      "o": 1.298651,
-      "h": 1.299039,
-      "l": 1.298651,
-      "c": 1.298954
-    },
-    {
-      "t": 1796264700,
-      "o": 1.298954,
-      "h": 1.298954,
-      "l": 1.298853,
-      "c": 1.298853
-    },
-    {
-      "t": 1796265000,
-      "o": 1.29887,
-      "h": 1.299224,
-      "l": 1.29887,
-      "c": 1.299073
-    },
-    {
-      "t": 1796265300,
-      "o": 1.299123,
-      "h": 1.299123,
-      "l": 1.298836,
-      "c": 1.298887
-    },
-    {
-      "t": 1796265600,
-      "o": 1.298836,
-      "h": 1.298836,
-      "l": 1.298735,
-      "c": 1.298735
-    },
-    {
-      "t": 1796265900,
-      "o": 1.298735,
-      "h": 1.298735,
-      "l": 1.298634,
-      "c": 1.298735
-    },
-    {
-      "t": 1796266200,
-      "o": 1.298617,
-      "h": 1.298617,
-      "l": 1.298313,
-      "c": 1.2986
-    },
-    {
-      "t": 1796266500,
-      "o": 1.298482,
-      "h": 1.298718,
-      "l": 1.298448,
-      "c": 1.298718
-    },
-    {
-      "t": 1796266800,
-      "o": 1.298668,
-      "h": 1.298735,
-      "l": 1.298583,
-      "c": 1.298617
-    },
-    {
-      "t": 1796267100,
-      "o": 1.29855,
-      "h": 1.298651,
-      "l": 1.298533,
-      "c": 1.298566
-    },
-    {
-      "t": 1796267400,
-      "o": 1.2986,
-      "h": 1.2986,
-      "l": 1.298381,
-      "c": 1.298381
-    },
-    {
-      "t": 1796267700,
-      "o": 1.29833,
-      "h": 1.29833,
-      "l": 1.297825,
-      "c": 1.29796
-    },
-    {
-      "t": 1796268000,
-      "o": 1.297471,
-      "h": 1.297539,
-      "l": 1.297353,
-      "c": 1.297539
-    },
-    {
-      "t": 1796268300,
-      "o": 1.297522,
-      "h": 1.297522,
-      "l": 1.297438,
-      "c": 1.297438
-    },
-    {
-      "t": 1796268600,
-      "o": 1.297471,
-      "h": 1.297808,
-      "l": 1.297471,
-      "c": 1.29769
-    },
-    {
-      "t": 1796268900,
-      "o": 1.297673,
-      "h": 1.297673,
-      "l": 1.297589,
-      "c": 1.297589
-    },
-    {
-      "t": 1796269200,
-      "o": 1.297589,
-      "h": 1.297606,
-      "l": 1.297539,
-      "c": 1.297539
-    },
-    {
-      "t": 1796269500,
-      "o": 1.297505,
-      "h": 1.297522,
-      "l": 1.297101,
-      "c": 1.297101
-    },
-    {
-      "t": 1796269800,
-      "o": 1.29732,
-      "h": 1.297488,
-      "l": 1.297202,
-      "c": 1.29737
-    },
-    {
-      "t": 1796270100,
-      "o": 1.297303,
-      "h": 1.29732,
-      "l": 1.297118,
-      "c": 1.297252
-    },
-    {
-      "t": 1796270400,
-      "o": 1.297269,
-      "h": 1.297286,
-      "l": 1.297135,
-      "c": 1.297286
-    },
-    {
-      "t": 1796270700,
-      "o": 1.297219,
-      "h": 1.297286,
-      "l": 1.297168,
-      "c": 1.297168
-    },
-    {
-      "t": 1796271000,
-      "o": 1.297151,
-      "h": 1.297151,
-      "l": 1.296983,
-      "c": 1.296983
-    },
-    {
-      "t": 1796271300,
-      "o": 1.297067,
-      "h": 1.297067,
-      "l": 1.296731,
-      "c": 1.296731
-    },
-    {
-      "t": 1796271600,
-      "o": 1.296781,
-      "h": 1.296798,
-      "l": 1.296748,
-      "c": 1.296748
-    },
-    {
-      "t": 1796271900,
-      "o": 1.296765,
-      "h": 1.296765,
-      "l": 1.296412,
-      "c": 1.296462
-    },
-    {
-      "t": 1796272200,
-      "o": 1.29621,
-      "h": 1.296227,
-      "l": 1.296193,
-      "c": 1.29621
-    },
-    {
-      "t": 1796272500,
-      "o": 1.296126,
-      "h": 1.296143,
-      "l": 1.29584,
-      "c": 1.29584
-    },
-    {
-      "t": 1796272800,
-      "o": 1.29579,
-      "h": 1.296327,
-      "l": 1.29579,
-      "c": 1.296126
-    },
-    {
-      "t": 1796273100,
-      "o": 1.296109,
-      "h": 1.29626,
-      "l": 1.296092,
-      "c": 1.296126
-    },
-    {
-      "t": 1796273400,
-      "o": 1.29626,
-      "h": 1.296428,
-      "l": 1.29616,
-      "c": 1.296428
-    },
-    {
-      "t": 1796273700,
-      "o": 1.296445,
-      "h": 1.296496,
-      "l": 1.296378,
-      "c": 1.296496
-    },
-    {
-      "t": 1796274000,
-      "o": 1.296462,
-      "h": 1.296546,
-      "l": 1.296327,
-      "c": 1.296327
-    },
-    {
-      "t": 1796274300,
-      "o": 1.296327,
-      "h": 1.296412,
-      "l": 1.296311,
-      "c": 1.296378
-    },
-    {
-      "t": 1796274600,
-      "o": 1.296361,
-      "h": 1.296496,
-      "l": 1.296344,
-      "c": 1.296344
-    },
     {
       "t": 1796274900,
       "o": 1.296277,
@@ -2404,7 +1933,7 @@
     {
       "t": 1796341200,
       "o": 1.296866,
-      "h": 1.296866,
+      "h": 1.29695,
       "l": 1.296765,
       "c": 1.296849
     },
@@ -3027,7 +2556,7 @@
     {
       "t": 1796367900,
       "o": 1.294364,
-      "h": 1.294649,
+      "h": 1.294666,
       "l": 1.294364,
       "c": 1.294649
     },
@@ -4318,88 +3847,595 @@
       "h": 1.298836,
       "l": 1.298836,
       "c": 1.298836
+    },
+    {
+      "t": 1796601600,
+      "o": 1.298499,
+      "h": 1.29855,
+      "l": 1.298347,
+      "c": 1.29855
+    },
+    {
+      "t": 1796601900,
+      "o": 1.298465,
+      "h": 1.298752,
+      "l": 1.298465,
+      "c": 1.298533
+    },
+    {
+      "t": 1796602200,
+      "o": 1.298533,
+      "h": 1.298668,
+      "l": 1.298533,
+      "c": 1.298668
+    },
+    {
+      "t": 1796602500,
+      "o": 1.298769,
+      "h": 1.298971,
+      "l": 1.298769,
+      "c": 1.298853
+    },
+    {
+      "t": 1796602800,
+      "o": 1.298819,
+      "h": 1.298819,
+      "l": 1.298735,
+      "c": 1.298735
+    },
+    {
+      "t": 1796603100,
+      "o": 1.298718,
+      "h": 1.298752,
+      "l": 1.298701,
+      "c": 1.298752
+    },
+    {
+      "t": 1796603400,
+      "o": 1.298752,
+      "h": 1.298853,
+      "l": 1.298634,
+      "c": 1.298634
+    },
+    {
+      "t": 1796603700,
+      "o": 1.298651,
+      "h": 1.298651,
+      "l": 1.298499,
+      "c": 1.298499
+    },
+    {
+      "t": 1796604000,
+      "o": 1.298566,
+      "h": 1.2986,
+      "l": 1.298432,
+      "c": 1.2986
+    },
+    {
+      "t": 1796604300,
+      "o": 1.298684,
+      "h": 1.298718,
+      "l": 1.298651,
+      "c": 1.298651
+    },
+    {
+      "t": 1796604600,
+      "o": 1.298668,
+      "h": 1.298718,
+      "l": 1.298617,
+      "c": 1.298617
+    },
+    {
+      "t": 1796604900,
+      "o": 1.298583,
+      "h": 1.298583,
+      "l": 1.298465,
+      "c": 1.298566
+    },
+    {
+      "t": 1796605200,
+      "o": 1.2986,
+      "h": 1.299241,
+      "l": 1.2986,
+      "c": 1.299241
+    },
+    {
+      "t": 1796605500,
+      "o": 1.299427,
+      "h": 1.299444,
+      "l": 1.299123,
+      "c": 1.299123
+    },
+    {
+      "t": 1796605800,
+      "o": 1.299039,
+      "h": 1.299241,
+      "l": 1.299039,
+      "c": 1.299174
+    },
+    {
+      "t": 1796606100,
+      "o": 1.29914,
+      "h": 1.29914,
+      "l": 1.298937,
+      "c": 1.298954
+    },
+    {
+      "t": 1796606400,
+      "o": 1.298937,
+      "h": 1.299039,
+      "l": 1.298853,
+      "c": 1.298853
+    },
+    {
+      "t": 1796606700,
+      "o": 1.29887,
+      "h": 1.298887,
+      "l": 1.298769,
+      "c": 1.298769
+    },
+    {
+      "t": 1796607000,
+      "o": 1.298819,
+      "h": 1.298819,
+      "l": 1.298145,
+      "c": 1.298145
+    },
+    {
+      "t": 1796607300,
+      "o": 1.297976,
+      "h": 1.298061,
+      "l": 1.29796,
+      "c": 1.29796
+    },
+    {
+      "t": 1796607600,
+      "o": 1.297858,
+      "h": 1.298179,
+      "l": 1.297858,
+      "c": 1.298179
+    },
+    {
+      "t": 1796607900,
+      "o": 1.29828,
+      "h": 1.298415,
+      "l": 1.298263,
+      "c": 1.298415
+    },
+    {
+      "t": 1796608200,
+      "o": 1.298347,
+      "h": 1.298499,
+      "l": 1.298347,
+      "c": 1.298448
+    },
+    {
+      "t": 1796608500,
+      "o": 1.298448,
+      "h": 1.298448,
+      "l": 1.298212,
+      "c": 1.298246
+    },
+    {
+      "t": 1796608800,
+      "o": 1.29833,
+      "h": 1.298381,
+      "l": 1.298246,
+      "c": 1.29833
+    },
+    {
+      "t": 1796609100,
+      "o": 1.298246,
+      "h": 1.298364,
+      "l": 1.298128,
+      "c": 1.298128
+    },
+    {
+      "t": 1796609400,
+      "o": 1.298044,
+      "h": 1.298128,
+      "l": 1.298044,
+      "c": 1.298128
+    },
+    {
+      "t": 1796609700,
+      "o": 1.298094,
+      "h": 1.298145,
+      "l": 1.298044,
+      "c": 1.298044
+    },
+    {
+      "t": 1796610000,
+      "o": 1.297976,
+      "h": 1.298128,
+      "l": 1.297976,
+      "c": 1.298078
+    },
+    {
+      "t": 1796610300,
+      "o": 1.298078,
+      "h": 1.298078,
+      "l": 1.297993,
+      "c": 1.298027
+    },
+    {
+      "t": 1796610600,
+      "o": 1.297993,
+      "h": 1.297993,
+      "l": 1.297909,
+      "c": 1.297926
+    },
+    {
+      "t": 1796610900,
+      "o": 1.297842,
+      "h": 1.297842,
+      "l": 1.297741,
+      "c": 1.297741
+    },
+    {
+      "t": 1796611200,
+      "o": 1.297774,
+      "h": 1.297774,
+      "l": 1.297741,
+      "c": 1.297741
+    },
+    {
+      "t": 1796611500,
+      "o": 1.297741,
+      "h": 1.297842,
+      "l": 1.297741,
+      "c": 1.297842
+    },
+    {
+      "t": 1796611800,
+      "o": 1.297791,
+      "h": 1.297791,
+      "l": 1.297724,
+      "c": 1.297724
+    },
+    {
+      "t": 1796612100,
+      "o": 1.297774,
+      "h": 1.297858,
+      "l": 1.297757,
+      "c": 1.297842
+    },
+    {
+      "t": 1796612400,
+      "o": 1.297875,
+      "h": 1.29796,
+      "l": 1.297757,
+      "c": 1.29796
+    },
+    {
+      "t": 1796612700,
+      "o": 1.298128,
+      "h": 1.298347,
+      "l": 1.298128,
+      "c": 1.298263
+    },
+    {
+      "t": 1796613000,
+      "o": 1.298263,
+      "h": 1.298297,
+      "l": 1.298145,
+      "c": 1.298246
+    },
+    {
+      "t": 1796613300,
+      "o": 1.298246,
+      "h": 1.298347,
+      "l": 1.298229,
+      "c": 1.298347
+    },
+    {
+      "t": 1796613600,
+      "o": 1.298448,
+      "h": 1.298583,
+      "l": 1.298448,
+      "c": 1.298583
+    },
+    {
+      "t": 1796613900,
+      "o": 1.298617,
+      "h": 1.298735,
+      "l": 1.2986,
+      "c": 1.298735
+    },
+    {
+      "t": 1796614200,
+      "o": 1.298735,
+      "h": 1.298735,
+      "l": 1.298668,
+      "c": 1.298668
+    },
+    {
+      "t": 1796614500,
+      "o": 1.298668,
+      "h": 1.298735,
+      "l": 1.298634,
+      "c": 1.298634
+    },
+    {
+      "t": 1796614800,
+      "o": 1.29855,
+      "h": 1.298583,
+      "l": 1.298533,
+      "c": 1.298533
+    },
+    {
+      "t": 1796615100,
+      "o": 1.298516,
+      "h": 1.298516,
+      "l": 1.298432,
+      "c": 1.298432
+    },
+    {
+      "t": 1796615400,
+      "o": 1.298465,
+      "h": 1.29855,
+      "l": 1.298465,
+      "c": 1.298533
+    },
+    {
+      "t": 1796615700,
+      "o": 1.298566,
+      "h": 1.2986,
+      "l": 1.298499,
+      "c": 1.29855
+    },
+    {
+      "t": 1796616000,
+      "o": 1.298718,
+      "h": 1.298836,
+      "l": 1.298718,
+      "c": 1.298769
+    },
+    {
+      "t": 1796616300,
+      "o": 1.298769,
+      "h": 1.298853,
+      "l": 1.298701,
+      "c": 1.298701
+    },
+    {
+      "t": 1796616600,
+      "o": 1.298752,
+      "h": 1.298802,
+      "l": 1.298735,
+      "c": 1.298752
+    },
+    {
+      "t": 1796616900,
+      "o": 1.298769,
+      "h": 1.298853,
+      "l": 1.298701,
+      "c": 1.298701
+    },
+    {
+      "t": 1796617200,
+      "o": 1.298701,
+      "h": 1.298701,
+      "l": 1.298583,
+      "c": 1.298617
+    },
+    {
+      "t": 1796617500,
+      "o": 1.298516,
+      "h": 1.298617,
+      "l": 1.298482,
+      "c": 1.298617
+    },
+    {
+      "t": 1796617800,
+      "o": 1.298432,
+      "h": 1.298516,
+      "l": 1.298432,
+      "c": 1.298448
+    },
+    {
+      "t": 1796618100,
+      "o": 1.29855,
+      "h": 1.298617,
+      "l": 1.298364,
+      "c": 1.298364
+    },
+    {
+      "t": 1796618400,
+      "o": 1.298364,
+      "h": 1.298516,
+      "l": 1.298364,
+      "c": 1.298432
+    },
+    {
+      "t": 1796618700,
+      "o": 1.298432,
+      "h": 1.298432,
+      "l": 1.298347,
+      "c": 1.298415
+    },
+    {
+      "t": 1796619000,
+      "o": 1.298364,
+      "h": 1.298398,
+      "l": 1.298229,
+      "c": 1.298229
+    },
+    {
+      "t": 1796619300,
+      "o": 1.298263,
+      "h": 1.298263,
+      "l": 1.298162,
+      "c": 1.298162
+    },
+    {
+      "t": 1796619600,
+      "o": 1.298196,
+      "h": 1.298246,
+      "l": 1.298179,
+      "c": 1.298246
+    },
+    {
+      "t": 1796619900,
+      "o": 1.298297,
+      "h": 1.298415,
+      "l": 1.298297,
+      "c": 1.298415
+    },
+    {
+      "t": 1796620200,
+      "o": 1.298398,
+      "h": 1.298415,
+      "l": 1.29833,
+      "c": 1.298415
+    },
+    {
+      "t": 1796620500,
+      "o": 1.298432,
+      "h": 1.298533,
+      "l": 1.298432,
+      "c": 1.298465
+    },
+    {
+      "t": 1796620800,
+      "o": 1.298516,
+      "h": 1.29855,
+      "l": 1.298516,
+      "c": 1.29855
+    },
+    {
+      "t": 1796621100,
+      "o": 1.2986,
+      "h": 1.298819,
+      "l": 1.2986,
+      "c": 1.298819
+    },
+    {
+      "t": 1796621400,
+      "o": 1.298853,
+      "h": 1.298887,
+      "l": 1.298819,
+      "c": 1.29887
+    },
+    {
+      "t": 1796621700,
+      "o": 1.298904,
+      "h": 1.298904,
+      "l": 1.298769,
+      "c": 1.298769
+    },
+    {
+      "t": 1796622000,
+      "o": 1.298651,
+      "h": 1.298651,
+      "l": 1.298617,
+      "c": 1.298634
+    },
+    {
+      "t": 1796622300,
+      "o": 1.298718,
+      "h": 1.298718,
+      "l": 1.298634,
+      "c": 1.298634
+    },
+    {
+      "t": 1796622600,
+      "o": 1.298533,
+      "h": 1.298651,
+      "l": 1.298516,
+      "c": 1.298651
+    },
+    {
+      "t": 1796622900,
+      "o": 1.298617,
+      "h": 1.298617,
+      "l": 1.2986,
+      "c": 1.298617
+    },
+    {
+      "t": 1796623200,
+      "o": 1.298668,
+      "h": 1.298887,
+      "l": 1.298668,
+      "c": 1.298836
+    },
+    {
+      "t": 1796623500,
+      "o": 1.298836,
+      "h": 1.298836,
+      "l": 1.298718,
+      "c": 1.298802
+    },
+    {
+      "t": 1796623800,
+      "o": 1.298802,
+      "h": 1.298937,
+      "l": 1.298802,
+      "c": 1.298937
+    },
+    {
+      "t": 1796624100,
+      "o": 1.298937,
+      "h": 1.298937,
+      "l": 1.298904,
+      "c": 1.298904
+    },
+    {
+      "t": 1796624400,
+      "o": 1.299005,
+      "h": 1.299309,
+      "l": 1.299005,
+      "c": 1.299309
+    },
+    {
+      "t": 1796624700,
+      "o": 1.299427,
+      "h": 1.299461,
+      "l": 1.299241,
+      "c": 1.299241
+    },
+    {
+      "t": 1796625000,
+      "o": 1.299241,
+      "h": 1.299258,
+      "l": 1.299207,
+      "c": 1.299224
+    },
+    {
+      "t": 1796625300,
+      "o": 1.299224,
+      "h": 1.299224,
+      "l": 1.299056,
+      "c": 1.299056
+    },
+    {
+      "t": 1796625550,
+      "o": 1.299005,
+      "h": 1.299005,
+      "l": 1.299005,
+      "c": 1.299005
     }
   ],
   "calendar": [
     {
-      "title": "M4 Money Supply m/m",
+      "title": "Lloyds HPI m/m",
       "currency": "GBP",
       "impact": "Low",
       "forecast": "0.2%",
-      "previous": "0.1%",
-      "url": "https://www.forexfactory.com/calendar/348-uk-m4-money-supply-mm",
-      "timeUtc": "2026-11-30T09:30:00+00:00",
-      "timeChicago": "2026-11-30T03:30:00-06:00"
+      "previous": "-0.6%",
+      "url": "https://www.forexfactory.com/calendar/151-uk-lloyds-hpi-mm",
+      "timeUtc": "2026-12-07T07:00:00+00:00",
+      "timeChicago": "2026-12-07T01:00:00-06:00"
     },
     {
-      "title": "Mortgage Approvals",
+      "title": "BOE Gov Bailey Speaks",
       "currency": "GBP",
-      "impact": "Low",
-      "forecast": "53K",
-      "previous": "53K",
-      "url": "https://www.forexfactory.com/calendar/287-uk-mortgage-approvals",
-      "timeUtc": "2026-11-30T09:30:00+00:00",
-      "timeChicago": "2026-11-30T03:30:00-06:00"
-    },
-    {
-      "title": "Net Lending to Individuals m/m",
-      "currency": "GBP",
-      "impact": "Low",
-      "forecast": "5.6B",
-      "previous": "5.8B",
-      "url": "https://www.forexfactory.com/calendar/343-uk-net-lending-to-individuals-mm",
-      "timeUtc": "2026-11-30T09:32:00+00:00",
-      "timeChicago": "2026-11-30T03:32:00-06:00"
-    },
-    {
-      "title": "Chicago PMI",
-      "currency": "USD",
-      "impact": "Low",
-      "forecast": "54.2",
-      "previous": "55.3",
-      "url": "https://www.forexfactory.com/calendar/189-us-chicago-pmi",
-      "timeUtc": "2026-11-30T14:45:00+00:00",
-      "timeChicago": "2026-11-30T08:45:00-06:00"
-    },
-    {
-      "title": "BRC Shop Price Index y/y",
-      "currency": "GBP",
-      "impact": "Low",
-      "forecast": "2.3%",
-      "previous": "2.1%",
-      "url": "https://www.forexfactory.com/calendar/116-uk-brc-shop-price-index-yy",
-      "timeUtc": "2026-12-01T00:01:00+00:00",
-      "timeChicago": "2026-11-30T18:01:00-06:00"
-    },
-    {
-      "title": "Nationwide HPI m/m",
-      "currency": "GBP",
-      "impact": "Low",
-      "forecast": "-0.2%",
-      "previous": "0.0%",
-      "url": "https://www.forexfactory.com/calendar/242-uk-nationwide-hpi-mm",
-      "timeUtc": "2026-12-01T07:00:00+00:00",
-      "timeChicago": "2026-12-01T01:00:00-06:00"
-    },
-    {
-      "title": "MPC Member Pill Speaks",
-      "currency": "GBP",
-      "impact": "Low",
+      "impact": "Medium",
       "forecast": "",
       "previous": "",
-      "url": "https://www.forexfactory.com/calendar/850-uk-mpc-member-pill-speaks",
-      "timeUtc": "2026-12-01T08:55:00+00:00",
-      "timeChicago": "2026-12-01T02:55:00-06:00"
-    },
-    {
-      "title": "Final Manufacturing PMI",
-      "currency": "GBP",
-      "impact": "Low",
-      "forecast": "52.7",
-      "previous": "52.7",
-      "url": "https://www.forexfactory.com/calendar/249-uk-final-manufacturing-pmi",
-      "timeUtc": "2026-12-01T09:30:00+00:00",
-      "timeChicago": "2026-12-01T03:30:00-06:00"
+      "url": "https://www.forexfactory.com/calendar/838-uk-boe-gov-bailey-speaks",
+      "timeUtc": "2026-12-07T09:15:00+00:00",
+      "timeChicago": "2026-12-07T03:15:00-06:00"
     },
     {
       "title": "MPC Member Breeden Speaks",
@@ -4408,88 +4444,118 @@
       "forecast": "",
       "previous": "",
       "url": "https://www.forexfactory.com/calendar/899-uk-mpc-member-breeden-speaks",
-      "timeUtc": "2026-12-01T12:50:00+00:00",
-      "timeChicago": "2026-12-01T06:50:00-06:00"
+      "timeUtc": "2026-12-07T10:30:00+00:00",
+      "timeChicago": "2026-12-07T04:30:00-06:00"
     },
     {
-      "title": "Final Manufacturing PMI",
+      "title": "MPC Member Ramsden Speaks",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/689-uk-mpc-member-ramsden-speaks",
+      "timeUtc": "2026-12-07T11:30:00+00:00",
+      "timeChicago": "2026-12-07T05:30:00-06:00"
+    },
+    {
+      "title": "Consumer Credit m/m",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "54.5",
-      "previous": "54.5",
-      "url": "https://www.forexfactory.com/calendar/553-us-final-manufacturing-pmi",
-      "timeUtc": "2026-12-01T14:45:00+00:00",
-      "timeChicago": "2026-12-01T08:45:00-06:00"
+      "forecast": "14.2B",
+      "previous": "27.8B",
+      "url": "https://www.forexfactory.com/calendar/341-us-consumer-credit-mm",
+      "timeUtc": "2026-12-07T20:00:00+00:00",
+      "timeChicago": "2026-12-07T14:00:00-06:00"
     },
     {
-      "title": "ISM Manufacturing PMI",
-      "currency": "USD",
-      "impact": "Medium",
-      "forecast": "55.0",
-      "previous": "55.5",
-      "url": "https://www.forexfactory.com/calendar/252-us-ism-manufacturing-pmi",
-      "timeUtc": "2026-12-01T15:00:00+00:00",
-      "timeChicago": "2026-12-01T09:00:00-06:00"
+      "title": "BRC Retail Sales Monitor y/y",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "1.3%",
+      "previous": "1.1%",
+      "url": "https://www.forexfactory.com/calendar/114-uk-brc-retail-sales-monitor-yy",
+      "timeUtc": "2026-12-08T00:01:00+00:00",
+      "timeChicago": "2026-12-07T18:01:00-06:00"
     },
     {
-      "title": "JOLTS Job Openings",
-      "currency": "USD",
-      "impact": "Medium",
-      "forecast": "7.44M",
-      "previous": "7.52M",
-      "url": "https://www.forexfactory.com/calendar/578-us-jolts-job-openings",
-      "timeUtc": "2026-12-01T15:00:00+00:00",
-      "timeChicago": "2026-12-01T09:00:00-06:00"
+      "title": "10-y Bond Auction",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "5.27|3.4",
+      "url": "https://www.forexfactory.com/calendar/526-uk-10-y-bond-auction",
+      "timeUtc": "2026-12-08T10:33:00+00:00",
+      "timeChicago": "2026-12-08T04:33:00-06:00"
     },
     {
-      "title": "Construction Spending m/m",
+      "title": "NFIB Small Business Index",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "0.7%",
-      "previous": "-1.9%",
-      "url": "https://www.forexfactory.com/calendar/205-us-construction-spending-mm",
-      "timeUtc": "2026-12-01T15:00:00+00:00",
-      "timeChicago": "2026-12-01T09:00:00-06:00"
+      "forecast": "98.3",
+      "previous": "97.8",
+      "url": "https://www.forexfactory.com/calendar/570-us-nfib-small-business-index",
+      "timeUtc": "2026-12-08T11:00:00+00:00",
+      "timeChicago": "2026-12-08T05:00:00-06:00"
     },
     {
-      "title": "FOMC Member Bowman Speaks",
+      "title": "ADP Weekly Employment Change",
       "currency": "USD",
       "impact": "Low",
       "forecast": "",
       "previous": "",
-      "url": "https://www.forexfactory.com/calendar/812-us-fomc-member-bowman-speaks",
-      "timeUtc": "2026-12-01T15:00:00+00:00",
-      "timeChicago": "2026-12-01T09:00:00-06:00"
+      "url": "https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change",
+      "timeUtc": "2026-12-08T13:15:00+00:00",
+      "timeChicago": "2026-12-08T07:15:00-06:00"
     },
     {
-      "title": "ISM Manufacturing Prices",
+      "title": "ADP Weekly Employment Change",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "71.4",
-      "previous": "75.2",
-      "url": "https://www.forexfactory.com/calendar/255-us-ism-manufacturing-prices",
-      "timeUtc": "2026-12-01T15:00:00+00:00",
-      "timeChicago": "2026-12-01T09:00:00-06:00"
+      "forecast": "",
+      "previous": "21.0K",
+      "url": "https://www.forexfactory.com/calendar/929-us-adp-weekly-employment-change",
+      "timeUtc": "2026-12-08T13:16:00+00:00",
+      "timeChicago": "2026-12-08T07:16:00-06:00"
     },
     {
-      "title": "RCM/TIPP Economic Optimism",
+      "title": "Revised Nonfarm Productivity q/q",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "49.3",
-      "previous": "48.5",
-      "url": "https://www.forexfactory.com/calendar/237-us-rcmtipp-economic-optimism",
-      "timeUtc": "2026-12-01T15:02:00+00:00",
-      "timeChicago": "2026-12-01T09:02:00-06:00"
+      "forecast": "4.3%",
+      "previous": "3.6%",
+      "url": "https://www.forexfactory.com/calendar/156-us-revised-nonfarm-productivity-qq",
+      "timeUtc": "2026-12-08T13:30:00+00:00",
+      "timeChicago": "2026-12-08T07:30:00-06:00"
     },
     {
-      "title": "Omdia Total Vehicle Sales",
+      "title": "Revised Unit Labor Costs q/q",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "15.8M",
-      "previous": "15.5M",
-      "url": "https://www.forexfactory.com/calendar/828-us-omdia-total-vehicle-sales",
-      "timeUtc": "2026-12-01T15:15:00+00:00",
-      "timeChicago": "2026-12-01T09:15:00-06:00"
+      "forecast": "-1.4%",
+      "previous": "-0.7%",
+      "url": "https://www.forexfactory.com/calendar/178-us-revised-unit-labor-costs-qq",
+      "timeUtc": "2026-12-08T13:30:00+00:00",
+      "timeChicago": "2026-12-08T07:30:00-06:00"
+    },
+    {
+      "title": "Trade Balance",
+      "currency": "USD",
+      "impact": "Low",
+      "forecast": "-119.4B",
+      "previous": "-105.0B",
+      "url": "https://www.forexfactory.com/calendar/117-us-trade-balance",
+      "timeUtc": "2026-12-08T13:30:00+00:00",
+      "timeChicago": "2026-12-08T07:30:00-06:00"
+    },
+    {
+      "title": "10-y Bond Auction",
+      "currency": "USD",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "5.02|2.5",
+      "url": "https://www.forexfactory.com/calendar/519-us-10-y-bond-auction",
+      "timeUtc": "2026-12-08T18:01:00+00:00",
+      "timeChicago": "2026-12-08T12:01:00-06:00"
     },
     {
       "title": "API Weekly Statistical Bulletin",
@@ -4498,168 +4564,278 @@
       "forecast": "",
       "previous": "",
       "url": "https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin",
-      "timeUtc": "2026-12-01T21:30:00+00:00",
-      "timeChicago": "2026-12-01T15:30:00-06:00"
+      "timeUtc": "2026-12-08T21:30:00+00:00",
+      "timeChicago": "2026-12-08T15:30:00-06:00"
     },
     {
-      "title": "MPC Member Mann Speaks",
-      "currency": "GBP",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "",
-      "url": "https://www.forexfactory.com/calendar/848-uk-mpc-member-mann-speaks",
-      "timeUtc": "2026-12-02T10:05:00+00:00",
-      "timeChicago": "2026-12-02T04:05:00-06:00"
-    },
-    {
-      "title": "ADP Non-Farm Employment Change",
+      "title": "Existing Home Sales",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "80K",
-      "previous": "86K",
-      "url": "https://www.forexfactory.com/calendar/75-us-adp-non-farm-employment-change",
-      "timeUtc": "2026-12-02T13:15:00+00:00",
-      "timeChicago": "2026-12-02T07:15:00-06:00"
+      "forecast": "3.67B",
+      "previous": "3.75M",
+      "url": "https://www.forexfactory.com/calendar/232-us-existing-home-sales",
+      "timeUtc": "2026-12-09T15:00:00+00:00",
+      "timeChicago": "2026-12-09T09:00:00-06:00"
+    },
+    {
+      "title": "Final Wholesale Inventories m/m",
+      "currency": "USD",
+      "impact": "Low",
+      "forecast": "0.9%",
+      "previous": "0.9%",
+      "url": "https://www.forexfactory.com/calendar/154-us-final-wholesale-inventories-mm",
+      "timeUtc": "2026-12-09T15:00:00+00:00",
+      "timeChicago": "2026-12-09T09:00:00-06:00"
     },
     {
       "title": "Crude Oil Inventories",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "1.0M",
-      "previous": "1.1M",
+      "forecast": "",
+      "previous": "3.3M",
       "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
-      "timeUtc": "2026-12-02T15:30:00+00:00",
-      "timeChicago": "2026-12-02T09:30:00-06:00"
+      "timeUtc": "2026-12-09T15:30:00+00:00",
+      "timeChicago": "2026-12-09T09:30:00-06:00"
     },
     {
-      "title": "Final Services PMI",
+      "title": "Federal Funds Rate",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "4.25%",
+      "previous": "4.00%",
+      "url": "https://www.forexfactory.com/calendar/1-us-federal-funds-rate",
+      "timeUtc": "2026-12-09T19:00:00+00:00",
+      "timeChicago": "2026-12-09T13:00:00-06:00"
+    },
+    {
+      "title": "FOMC Economic Projections",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/527-us-fomc-economic-projections",
+      "timeUtc": "2026-12-09T19:00:00+00:00",
+      "timeChicago": "2026-12-09T13:00:00-06:00"
+    },
+    {
+      "title": "FOMC Statement",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/4-us-fomc-statement",
+      "timeUtc": "2026-12-09T19:00:00+00:00",
+      "timeChicago": "2026-12-09T13:00:00-06:00"
+    },
+    {
+      "title": "FOMC Press Conference",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/512-us-fomc-press-conference",
+      "timeUtc": "2026-12-09T19:30:00+00:00",
+      "timeChicago": "2026-12-09T13:30:00-06:00"
+    },
+    {
+      "title": "RICS House Price Balance",
       "currency": "GBP",
       "impact": "Low",
-      "forecast": "52.0",
-      "previous": "52.0",
-      "url": "https://www.forexfactory.com/calendar/250-uk-final-services-pmi",
-      "timeUtc": "2026-12-03T09:30:00+00:00",
-      "timeChicago": "2026-12-03T03:30:00-06:00"
+      "forecast": "-38%",
+      "previous": "-36%",
+      "url": "https://www.forexfactory.com/calendar/260-uk-rics-house-price-balance",
+      "timeUtc": "2026-12-10T00:01:00+00:00",
+      "timeChicago": "2026-12-09T18:01:00-06:00"
     },
     {
-      "title": "Challenger Job Cuts y/y",
+      "title": "Core CPI m/m",
       "currency": "USD",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-71.3%",
-      "url": "https://www.forexfactory.com/calendar/76-us-challenger-job-cuts-yy",
-      "timeUtc": "2026-12-03T10:30:00+00:00",
-      "timeChicago": "2026-12-03T04:30:00-06:00"
+      "impact": "High",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "url": "https://www.forexfactory.com/calendar/79-us-core-cpi-mm",
+      "timeUtc": "2026-12-10T13:30:00+00:00",
+      "timeChicago": "2026-12-10T07:30:00-06:00"
+    },
+    {
+      "title": "Core CPI y/y",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "2.9%",
+      "previous": "2.6%",
+      "url": "https://www.forexfactory.com/calendar/933-us-core-cpi-yy",
+      "timeUtc": "2026-12-10T13:30:00+00:00",
+      "timeChicago": "2026-12-10T07:30:00-06:00"
+    },
+    {
+      "title": "CPI m/m",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.4%",
+      "url": "https://www.forexfactory.com/calendar/78-us-cpi-mm",
+      "timeUtc": "2026-12-10T13:30:00+00:00",
+      "timeChicago": "2026-12-10T07:30:00-06:00"
+    },
+    {
+      "title": "CPI y/y",
+      "currency": "USD",
+      "impact": "High",
+      "forecast": "3.7%",
+      "previous": "3.7%",
+      "url": "https://www.forexfactory.com/calendar/884-us-cpi-yy",
+      "timeUtc": "2026-12-10T13:30:00+00:00",
+      "timeChicago": "2026-12-10T07:30:00-06:00"
     },
     {
       "title": "Unemployment Claims",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "192K",
-      "previous": "189K",
+      "forecast": "193K",
+      "previous": "181K",
       "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
-      "timeUtc": "2026-12-03T13:30:00+00:00",
-      "timeChicago": "2026-12-03T07:30:00-06:00"
-    },
-    {
-      "title": "Final Services PMI",
-      "currency": "USD",
-      "impact": "Low",
-      "forecast": "54.7",
-      "previous": "54.7",
-      "url": "https://www.forexfactory.com/calendar/584-us-final-services-pmi",
-      "timeUtc": "2026-12-03T14:45:00+00:00",
-      "timeChicago": "2026-12-03T08:45:00-06:00"
-    },
-    {
-      "title": "ISM Services PMI",
-      "currency": "USD",
-      "impact": "Medium",
-      "forecast": "54.6",
-      "previous": "54.5",
-      "url": "https://www.forexfactory.com/calendar/253-us-ism-services-pmi",
-      "timeUtc": "2026-12-03T15:00:00+00:00",
-      "timeChicago": "2026-12-03T09:00:00-06:00"
-    },
-    {
-      "title": "Factory Orders m/m",
-      "currency": "USD",
-      "impact": "Low",
-      "forecast": "0.4%",
-      "previous": "1.8%",
-      "url": "https://www.forexfactory.com/calendar/351-us-factory-orders-mm",
-      "timeUtc": "2026-12-03T15:00:00+00:00",
-      "timeChicago": "2026-12-03T09:00:00-06:00"
+      "timeUtc": "2026-12-10T13:30:00+00:00",
+      "timeChicago": "2026-12-10T07:30:00-06:00"
     },
     {
       "title": "Natural Gas Storage",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "-22B",
+      "forecast": "",
       "previous": "-24B",
       "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
-      "timeUtc": "2026-12-03T15:30:00+00:00",
-      "timeChicago": "2026-12-03T09:30:00-06:00"
+      "timeUtc": "2026-12-10T15:30:00+00:00",
+      "timeChicago": "2026-12-10T09:30:00-06:00"
     },
     {
-      "title": "Construction PMI",
+      "title": "30-y Bond Auction",
+      "currency": "USD",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "5.44|2.4",
+      "url": "https://www.forexfactory.com/calendar/540-us-30-y-bond-auction",
+      "timeUtc": "2026-12-10T18:01:00+00:00",
+      "timeChicago": "2026-12-10T12:01:00-06:00"
+    },
+    {
+      "title": "Federal Budget Balance",
+      "currency": "USD",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-404.1B",
+      "url": "https://www.forexfactory.com/calendar/322-us-federal-budget-balance",
+      "timeUtc": "2026-12-10T19:00:00+00:00",
+      "timeChicago": "2026-12-10T13:00:00-06:00"
+    },
+    {
+      "title": "GDP m/m",
+      "currency": "GBP",
+      "impact": "High",
+      "forecast": "0.1%",
+      "previous": "0.2%",
+      "url": "https://www.forexfactory.com/calendar/804-uk-gdp-mm",
+      "timeUtc": "2026-12-11T07:00:00+00:00",
+      "timeChicago": "2026-12-11T01:00:00-06:00"
+    },
+    {
+      "title": "Construction Output m/m",
       "currency": "GBP",
       "impact": "Low",
-      "forecast": "44.2",
-      "previous": "43.6",
-      "url": "https://www.forexfactory.com/calendar/251-uk-construction-pmi",
-      "timeUtc": "2026-12-04T09:30:00+00:00",
-      "timeChicago": "2026-12-04T03:30:00-06:00"
+      "forecast": "-0.4%",
+      "previous": "0.8%",
+      "url": "https://www.forexfactory.com/calendar/599-uk-construction-output-mm",
+      "timeUtc": "2026-12-11T07:00:00+00:00",
+      "timeChicago": "2026-12-11T01:00:00-06:00"
     },
     {
-      "title": "Average Hourly Earnings m/m",
+      "title": "Goods Trade Balance",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "-21.0B",
+      "previous": "-22.3B",
+      "url": "https://www.forexfactory.com/calendar/119-uk-goods-trade-balance",
+      "timeUtc": "2026-12-11T07:00:00+00:00",
+      "timeChicago": "2026-12-11T01:00:00-06:00"
+    },
+    {
+      "title": "Index of Services 3m/3m",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "0.6%",
+      "previous": "0.9%",
+      "url": "https://www.forexfactory.com/calendar/385-uk-index-of-services-3m3m",
+      "timeUtc": "2026-12-11T07:00:00+00:00",
+      "timeChicago": "2026-12-11T01:00:00-06:00"
+    },
+    {
+      "title": "Industrial Production m/m",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "0.0%",
+      "previous": "0.3%",
+      "url": "https://www.forexfactory.com/calendar/193-uk-industrial-production-mm",
+      "timeUtc": "2026-12-11T07:00:00+00:00",
+      "timeChicago": "2026-12-11T01:00:00-06:00"
+    },
+    {
+      "title": "Manufacturing Production m/m",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "0.1%",
+      "previous": "0.7%",
+      "url": "https://www.forexfactory.com/calendar/194-uk-manufacturing-production-mm",
+      "timeUtc": "2026-12-11T07:00:00+00:00",
+      "timeChicago": "2026-12-11T01:00:00-06:00"
+    },
+    {
+      "title": "Consumer Inflation Expectations",
+      "currency": "GBP",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.2%",
+      "url": "https://www.forexfactory.com/calendar/425-uk-consumer-inflation-expectations",
+      "timeUtc": "2026-12-11T09:30:00+00:00",
+      "timeChicago": "2026-12-11T03:30:00-06:00"
+    },
+    {
+      "title": "FOMC Member Barkin Speaks",
       "currency": "USD",
-      "impact": "High",
-      "forecast": "0.3%",
-      "previous": "0.4%",
-      "url": "https://www.forexfactory.com/calendar/159-us-average-hourly-earnings-mm",
-      "timeUtc": "2026-12-04T13:30:00+00:00",
-      "timeChicago": "2026-12-04T07:30:00-06:00"
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/728-us-fomc-member-barkin-speaks",
+      "timeUtc": "2026-12-11T14:40:00+00:00",
+      "timeChicago": "2026-12-11T08:40:00-06:00"
     },
     {
-      "title": "Non-Farm Employment Change",
+      "title": "FOMC Member Goolsbee Speaks",
       "currency": "USD",
-      "impact": "High",
-      "forecast": "92K",
-      "previous": "165K",
-      "url": "https://www.forexfactory.com/calendar/66-us-non-farm-employment-change",
-      "timeUtc": "2026-12-04T13:30:00+00:00",
-      "timeChicago": "2026-12-04T07:30:00-06:00"
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/889-us-fomc-member-goolsbee-speaks",
+      "timeUtc": "2026-12-11T14:40:00+00:00",
+      "timeChicago": "2026-12-11T08:40:00-06:00"
     },
     {
-      "title": "Unemployment Rate",
-      "currency": "USD",
-      "impact": "High",
-      "forecast": "4.1%",
-      "previous": "4.1%",
-      "url": "https://www.forexfactory.com/calendar/56-us-unemployment-rate",
-      "timeUtc": "2026-12-04T13:30:00+00:00",
-      "timeChicago": "2026-12-04T07:30:00-06:00"
-    },
-    {
-      "title": "Prelim UoM Consumer Sentiment",
-      "currency": "USD",
-      "impact": "Medium",
-      "forecast": "53.4",
-      "previous": "51.0",
-      "url": "https://www.forexfactory.com/calendar/53-us-prelim-uom-consumer-sentiment",
-      "timeUtc": "2026-12-04T15:00:00+00:00",
-      "timeChicago": "2026-12-04T09:00:00-06:00"
-    },
-    {
-      "title": "Prelim UoM Inflation Expectations",
+      "title": "FOMC Member Waller Speaks",
       "currency": "USD",
       "impact": "Medium",
       "forecast": "",
-      "previous": "4.3%",
-      "url": "https://www.forexfactory.com/calendar/236-us-prelim-uom-inflation-expectations",
-      "timeUtc": "2026-12-04T15:00:00+00:00",
-      "timeChicago": "2026-12-04T09:00:00-06:00"
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/839-us-fomc-member-waller-speaks",
+      "timeUtc": "2026-12-11T19:00:00+00:00",
+      "timeChicago": "2026-12-11T13:00:00-06:00"
+    },
+    {
+      "title": "FOMC Member Cook Speaks",
+      "currency": "USD",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "url": "https://www.forexfactory.com/calendar/886-us-fomc-member-cook-speaks",
+      "timeUtc": "2026-12-11T19:15:00+00:00",
+      "timeChicago": "2026-12-11T13:15:00-06:00"
     }
   ]
 }
