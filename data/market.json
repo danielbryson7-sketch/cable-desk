@@ -1,12 +1,12 @@
 {
   "meta": {
     "symbol": "GBP/USD",
-    "updatedAt": "2026-12-25T09:32:27.242607-06:00",
+    "updatedAt": "2026-12-25T14:53:20.130930-06:00",
     "timezone": "America/Chicago",
     "priceSource": "Yahoo Finance indicative GBPUSD=X",
     "calendarSource": "Forex Factory public weekly calendar",
     "modelVersion": "3.2 rolling day tape",
-    "checkpoint": "newYork"
+    "checkpoint": "refresh"
   },
   "quote": {
     "price": 1.279165,
