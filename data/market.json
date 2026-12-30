@@ -1,16 +1,16 @@
 {
   "meta": {
     "symbol": "GBP/USD",
-    "updatedAt": "2026-12-29T15:49:58.900198-06:00",
+    "updatedAt": "2026-12-29T20:28:35.161941-06:00",
     "timezone": "America/Chicago",
     "priceSource": "Yahoo Finance indicative GBPUSD=X",
     "calendarSource": "Forex Factory public weekly calendar",
     "modelVersion": "3.2 rolling day tape",
-    "checkpoint": "final"
+    "checkpoint": "refresh"
   },
   "quote": {
-    "price": 1.273172,
-    "asOf": 1798580985
+    "price": 1.273237,
+    "asOf": 1798597665
   },
   "previousMonth": {
     "start": "2026-11-01",
@@ -51,30 +51,30 @@
     "direction": "bullish"
   },
   "fourHour": {
-    "start": "2026-12-29T12:00:00-05:00",
-    "end": "2026-12-29T16:00:00-05:00",
-    "open": 1.274194,
-    "high": 1.274307,
-    "low": 1.272459,
-    "close": 1.273204,
-    "midpoint": 1.273383,
-    "rangePips": 18.5,
-    "direction": "bearish"
+    "start": "2026-12-29T16:00:00-05:00",
+    "end": "2026-12-29T20:00:00-05:00",
+    "open": 1.273123,
+    "high": 1.274389,
+    "low": 1.272653,
+    "close": 1.27348,
+    "midpoint": 1.273521,
+    "rangePips": 17.4,
+    "direction": "bullish"
   },
   "oneHour": {
-    "start": "2026-12-29T20:00:00+00:00",
-    "end": "2026-12-29T21:00:00+00:00",
-    "open": 1.27288,
-    "high": 1.273269,
-    "low": 1.27275,
-    "close": 1.273204,
-    "midpoint": 1.27301,
-    "rangePips": 5.2,
-    "direction": "bullish"
+    "start": "2026-12-30T01:00:00+00:00",
+    "end": "2026-12-30T02:00:00+00:00",
+    "open": 1.273318,
+    "high": 1.273383,
+    "low": 1.272232,
+    "close": 1.272669,
+    "midpoint": 1.272807,
+    "rangePips": 11.5,
+    "direction": "bearish"
   },
   "bias": {
     "direction": "Bearish",
-    "score": -7,
+    "score": -5,
     "maxScore": 15,
     "confidence": "mixed",
     "newsRisk": "low",
@@ -107,17 +107,17 @@
       },
       {
         "label": "Completed 4H",
-        "direction": "bearish",
+        "direction": "bullish",
         "weight": 2,
-        "range": "1.2725\u20131.2743",
-        "close": 1.273204
+        "range": "1.2727\u20131.2744",
+        "close": 1.27348
       },
       {
         "label": "Completed 1H",
-        "direction": "bullish",
+        "direction": "bearish",
         "weight": 1,
-        "range": "1.2728\u20131.2733",
-        "close": 1.273204
+        "range": "1.2722\u20131.2734",
+        "close": 1.272669
       }
     ],
     "todayEventCount": 3,
@@ -125,58 +125,44 @@
     "method": "Monthly \u2192 weekly \u2192 daily \u2192 4H \u2192 1H narrative; Asia supplies the intraday manipulation map and 5m confirms execution."
   },
   "sessions": {
-    "tradeDate": "2026-12-29",
+    "tradeDate": "2026-12-30",
     "asia": {
       "name": "Asian range",
-      "start": "2026-12-28T20:00:00-05:00",
-      "end": "2026-12-29T00:00:00-05:00",
-      "open": 1.278021,
-      "high": 1.278887,
-      "low": 1.276699,
-      "midpoint": 1.277793,
-      "close": 1.278217,
-      "rangePips": 21.9,
-      "complete": true,
-      "count": 48,
+      "start": "2026-12-29T20:00:00-05:00",
+      "end": "2026-12-30T00:00:00-05:00",
+      "open": 1.273318,
+      "high": 1.273383,
+      "low": 1.272232,
+      "midpoint": 1.272807,
+      "close": 1.273237,
+      "rangePips": 11.5,
+      "complete": false,
+      "count": 19,
       "quality": "clean",
       "qualityNote": "Compact accumulation range; suitable for watching a one-sided raid.",
-      "midnightOpen": 1.278168
+      "midnightOpen": null
     },
     "london": {
       "name": "London kill zone",
-      "start": "2026-12-29T02:00:00-05:00",
-      "end": "2026-12-29T05:00:00-05:00",
-      "open": 1.2774,
-      "high": 1.280393,
-      "low": 1.277074,
-      "midpoint": 1.278733,
-      "close": 1.278871,
-      "rangePips": 33.2,
-      "complete": true,
-      "count": 36,
-      "sweptAsiaHigh": true,
+      "start": "2026-12-30T02:00:00-05:00",
+      "end": "2026-12-30T05:00:00-05:00",
+      "complete": false,
+      "sweptAsiaHigh": false,
       "sweptAsiaLow": false,
-      "firstSweep": "Asian high"
+      "firstSweep": null
     },
     "newYork": {
       "name": "New York AM",
-      "start": "2026-12-29T07:00:00-05:00",
-      "end": "2026-12-29T10:00:00-05:00",
-      "open": 1.279312,
-      "high": 1.280016,
-      "low": 1.277923,
-      "midpoint": 1.27897,
-      "close": 1.2782,
-      "rangePips": 20.9,
-      "complete": true,
-      "count": 36
+      "start": "2026-12-30T07:00:00-05:00",
+      "end": "2026-12-30T10:00:00-05:00",
+      "complete": false
     },
     "playbook": {
       "state": "Bearish AMD watch",
       "verdict": "Prefer an Asian-high raid and rejection before expansion lower.",
       "expectedRaid": "Asian high",
       "firstTarget": "Asian low",
-      "firstTargetPrice": 1.276699,
+      "firstTargetPrice": 1.272232,
       "direction": "bearish",
       "steps": [
         "Liquidity condition: watch Asian high.",
@@ -195,38 +181,38 @@
       "shape": "M",
       "direction": "bearish",
       "status": "forming",
-      "firstExtreme": 1.273253,
-      "secondExtreme": 1.273269,
-      "apex": 1.27275,
-      "gapPips": 0.2,
-      "at": 1798577400,
+      "firstExtreme": 1.27335,
+      "secondExtreme": 1.273237,
+      "apex": 1.272232,
+      "gapPips": 1.1,
+      "at": 1798596300,
       "rule": "Two swing extremes 6\u201348 candles apart; Half Batman misses the first extreme by 5\u201312 pips; confirmation requires an apex close."
     },
-    "asiaStopHunt": "Asian high",
-    "hodLod": "HOD candidate \u00b7 high swept and rejected",
+    "asiaStopHunt": "None recorded",
+    "hodLod": "Unconfirmed \u00b7 no completed rejection",
     "levelCount": {
-      "label": "Level 2 drop",
-      "direction": "below",
-      "distancePips": 35.3,
+      "label": "Level 0 \u00b7 accumulation",
+      "direction": "inside",
+      "distancePips": 0.0,
       "bandPips": 25,
       "note": "Mechanical observation bands, not an assertion that price must reverse at Level 3."
     },
     "adr": {
       "averagePips": 57.9,
-      "usedPips": 81.3,
-      "usedPercent": 140.4
+      "usedPips": 0,
+      "usedPercent": 0.0
     },
     "emas": {
-      "ema13": 1.273151,
-      "ema50": 1.27354,
-      "mayo200": 1.27592,
+      "ema13": 1.273027,
+      "ema50": 1.27311,
+      "mayo200": 1.274727,
       "alignment": "bearish",
-      "mayoDistancePips": -27.5,
+      "mayoDistancePips": -14.9,
       "recentMayoTouch": false
     },
     "tdiProxy": {
-      "rsi13": 51.1,
-      "signal2": 50.7,
+      "rsi13": 55.3,
+      "signal2": 55.1,
       "state": "bullish",
       "note": "Transparent RSI-13 / 2-period signal proxy; not a proprietary TDI feed."
     },
@@ -238,90 +224,30 @@
   },
   "dayStory": {
     "status": "live",
-    "headline": "Sell-side delivery is holding below Asia",
-    "summary": "From the Asian open, GBP/USD is -48.5 pips. From the midnight open, it is -50.0 pips and currently sits below the Asian low. The live ICT reading is bearish; the BTMM scanner shows m pattern (forming).",
-    "asOf": "2026-12-29T16:49:45-05:00",
+    "headline": "Price is rotating back inside Asia",
+    "summary": "From the Asian open, GBP/USD is -0.8 pips. From the midnight open, it is +0.0 pips and currently sits inside the upper half of Asia. The live ICT reading is bearish; the BTMM scanner shows m pattern (forming).",
+    "asOf": "2026-12-29T21:27:45-05:00",
     "metrics": {
-      "sinceAsiaPips": -48.5,
-      "sinceMidnightPips": -50.0,
-      "high": 1.28059,
-      "highAt": "2026-12-29T06:45:00-05:00",
-      "low": 1.272459,
-      "lowAt": "2026-12-29T14:40:00-05:00",
-      "currentRelation": "below the Asian low"
+      "sinceAsiaPips": -0.8,
+      "sinceMidnightPips": 0.0,
+      "high": 1.273383,
+      "highAt": "2026-12-29T20:00:00-05:00",
+      "low": 1.272232,
+      "lowAt": "2026-12-29T20:25:00-05:00",
+      "currentRelation": "inside the upper half of Asia"
     },
     "timeline": [
       {
         "title": "Asian range",
         "time": "20:00\u201300:00 NY",
-        "status": "complete",
-        "open": 1.278021,
-        "high": 1.278887,
-        "low": 1.276699,
-        "close": 1.278217,
-        "rangePips": 21.9,
-        "movePips": 2.0,
-        "text": "Price rose 2.0 pips from 1.2780 to 1.2782; the phase covered 21.9 pips. It did not clear an Asian edge. It ended inside the upper half of Asia."
-      },
-      {
-        "title": "Midnight handoff",
-        "time": "00:00\u201302:00 NY",
-        "status": "complete",
-        "open": 1.278168,
-        "high": 1.278413,
-        "low": 1.277302,
-        "close": 1.277759,
-        "rangePips": 11.1,
-        "movePips": -4.1,
-        "text": "Price fell 4.1 pips from 1.2782 to 1.2778; the phase covered 11.1 pips. It did not clear an Asian edge. It ended inside the lower half of Asia."
-      },
-      {
-        "title": "London window",
-        "time": "02:00\u201305:00 NY",
-        "status": "complete",
-        "open": 1.2774,
-        "high": 1.280393,
-        "low": 1.277074,
-        "close": 1.278756,
-        "rangePips": 33.2,
-        "movePips": 13.6,
-        "text": "Price rose 13.6 pips from 1.2774 to 1.2788; the phase covered 33.2 pips. It traded through Asian high. It ended inside the upper half of Asia."
-      },
-      {
-        "title": "Post-London handoff",
-        "time": "05:00\u201307:00 NY",
-        "status": "complete",
-        "open": 1.278576,
-        "high": 1.28059,
-        "low": 1.2782,
-        "close": 1.279345,
-        "rangePips": 23.9,
-        "movePips": 7.7,
-        "text": "Price rose 7.7 pips from 1.2786 to 1.2793; the phase covered 23.9 pips. It traded through Asian high. It ended above the Asian high."
-      },
-      {
-        "title": "New York AM",
-        "time": "07:00\u201310:00 NY",
-        "status": "complete",
-        "open": 1.279312,
-        "high": 1.280016,
-        "low": 1.277841,
-        "close": 1.27856,
-        "rangePips": 21.8,
-        "movePips": -7.5,
-        "text": "Price fell 7.5 pips from 1.2793 to 1.2786; the phase covered 21.8 pips. It traded through Asian high. It ended inside the upper half of Asia."
-      },
-      {
-        "title": "After New York AM",
-        "time": "10:00\u201316:00 NY",
-        "status": "complete",
-        "open": 1.277841,
-        "high": 1.279754,
-        "low": 1.272459,
-        "close": 1.273107,
-        "rangePips": 73.0,
-        "movePips": -47.3,
-        "text": "Price fell 47.3 pips from 1.2778 to 1.2731; the phase covered 73.0 pips. It traded through Asian high and Asian low. It ended below the Asian low."
+        "status": "live",
+        "open": 1.273318,
+        "high": 1.273383,
+        "low": 1.272232,
+        "close": 1.273237,
+        "rangePips": 11.5,
+        "movePips": -0.8,
+        "text": "Price fell 0.8 pips from 1.2733 to 1.2732; the phase covered 11.5 pips. It did not clear an Asian edge. It ended inside the upper half of Asia."
       }
     ],
     "method": "Deterministic five-minute candle summary from 20:00 New York through the latest available candle; no AI generation is used during refreshes."
@@ -389,35 +315,28 @@
     {
       "key": "ARH",
       "label": "Asian range high",
-      "price": 1.278887,
+      "price": 1.273383,
       "side": "buy",
       "group": "session"
     },
     {
       "key": "AREQ",
       "label": "Asian equilibrium",
-      "price": 1.277793,
+      "price": 1.272807,
       "side": "mid",
       "group": "session"
     },
     {
       "key": "ARL",
       "label": "Asian range low",
-      "price": 1.276699,
+      "price": 1.272232,
       "side": "sell",
-      "group": "session"
-    },
-    {
-      "key": "MO",
-      "label": "Midnight open",
-      "price": 1.278168,
-      "side": "open",
       "group": "session"
     },
     {
       "key": "TGT",
       "label": "Asian low",
-      "price": 1.276699,
+      "price": 1.272232,
       "side": "sell",
       "group": "session",
       "focus": true
@@ -425,418 +344,26 @@
     {
       "key": "EMA13",
       "label": "BTMM fast EMA",
-      "price": 1.273151,
+      "price": 1.273027,
       "side": "buy",
       "group": "btmm"
     },
     {
       "key": "EMA50",
       "label": "BTMM 50 EMA",
-      "price": 1.27354,
+      "price": 1.27311,
       "side": "mid",
       "group": "btmm"
     },
     {
       "key": "MAYO",
       "label": "BTMM 200 EMA",
-      "price": 1.27592,
+      "price": 1.274727,
       "side": "open",
       "group": "btmm"
     }
   ],
   "candles": [
-    {
-      "t": 1798181400,
-      "o": 1.278086,
-      "h": 1.278625,
-      "l": 1.278086,
-      "c": 1.278625
-    },
-    {
-      "t": 1798181700,
-      "o": 1.277841,
-      "h": 1.278445,
-      "l": 1.277841,
-      "c": 1.278445
-    },
-    {
-      "t": 1798182000,
-      "o": 1.278445,
-      "h": 1.27982,
-      "l": 1.278445,
-      "c": 1.27982
-    },
-    {
-      "t": 1798182300,
-      "o": 1.279034,
-      "h": 1.279034,
-      "l": 1.278969,
-      "c": 1.279034
-    },
-    {
-      "t": 1798182600,
-      "o": 1.279034,
-      "h": 1.27982,
-      "l": 1.279034,
-      "c": 1.279279
-    },
-    {
-      "t": 1798182900,
-      "o": 1.279214,
-      "h": 1.279394,
-      "l": 1.27905,
-      "c": 1.27905
-    },
-    {
-      "t": 1798183200,
-      "o": 1.278478,
-      "h": 1.278478,
-      "l": 1.277825,
-      "c": 1.277825
-    },
-    {
-      "t": 1798183500,
-      "o": 1.27758,
-      "h": 1.277939,
-      "l": 1.27758,
-      "c": 1.277939
-    },
-    {
-      "t": 1798183800,
-      "o": 1.27758,
-      "h": 1.277939,
-      "l": 1.27758,
-      "c": 1.277939
-    },
-    {
-      "t": 1798184100,
-      "o": 1.277351,
-      "h": 1.277939,
-      "l": 1.277351,
-      "c": 1.277939
-    },
-    {
-      "t": 1798184400,
-      "o": 1.277939,
-      "h": 1.277939,
-      "l": 1.277939,
-      "c": 1.277939
-    },
-    {
-      "t": 1798184700,
-      "o": 1.277939,
-      "h": 1.277939,
-      "l": 1.277939,
-      "c": 1.277939
-    },
-    {
-      "t": 1798190400,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798190700,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798191000,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798191300,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798191600,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798191900,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798192200,
-      "o": 1.279165,
-      "h": 1.279165,
-      "l": 1.279165,
-      "c": 1.279165
-    },
-    {
-      "t": 1798236000,
-      "o": 1.27964,
-      "h": 1.27964,
-      "l": 1.27964,
-      "c": 1.27964
-    },
-    {
-      "t": 1798236300,
-      "o": 1.27964,
-      "h": 1.27964,
-      "l": 1.27964,
-      "c": 1.27964
-    },
-    {
-      "t": 1798236600,
-      "o": 1.27964,
-      "h": 1.27964,
-      "l": 1.27964,
-      "c": 1.27964
-    },
-    {
-      "t": 1798236900,
-      "o": 1.27964,
-      "h": 1.27964,
-      "l": 1.27964,
-      "c": 1.27964
-    },
-    {
-      "t": 1798237200,
-      "o": 1.27964,
-      "h": 1.27964,
-      "l": 1.27964,
-      "c": 1.27964
-    },
-    {
-      "t": 1798237500,
-      "o": 1.27964,
-      "h": 1.27964,
-      "l": 1.27964,
-      "c": 1.27964
-    },
-    {
-      "t": 1798416000,
-      "o": 1.278527,
-      "h": 1.278674,
-      "l": 1.278527,
-      "c": 1.278674
-    },
-    {
-      "t": 1798416300,
-      "o": 1.27892,
-      "h": 1.278936,
-      "l": 1.278871,
-      "c": 1.278887
-    },
-    {
-      "t": 1798416600,
-      "o": 1.279034,
-      "h": 1.279198,
-      "l": 1.279034,
-      "c": 1.279149
-    },
-    {
-      "t": 1798416900,
-      "o": 1.279149,
-      "h": 1.279443,
-      "l": 1.279149,
-      "c": 1.279427
-    },
-    {
-      "t": 1798417200,
-      "o": 1.27946,
-      "h": 1.27946,
-      "l": 1.279132,
-      "c": 1.279181
-    },
-    {
-      "t": 1798417500,
-      "o": 1.279067,
-      "h": 1.279083,
-      "l": 1.279018,
-      "c": 1.279083
-    },
-    {
-      "t": 1798417800,
-      "o": 1.279149,
-      "h": 1.279198,
-      "l": 1.278969,
-      "c": 1.278969
-    },
-    {
-      "t": 1798418100,
-      "o": 1.278854,
-      "h": 1.278985,
-      "l": 1.278674,
-      "c": 1.278985
-    },
-    {
-      "t": 1798418400,
-      "o": 1.278936,
-      "h": 1.278936,
-      "l": 1.278756,
-      "c": 1.278756
-    },
-    {
-      "t": 1798418700,
-      "o": 1.278658,
-      "h": 1.278969,
-      "l": 1.278658,
-      "c": 1.278969
-    },
-    {
-      "t": 1798419000,
-      "o": 1.279034,
-      "h": 1.279034,
-      "l": 1.278756,
-      "c": 1.278936
-    },
-    {
-      "t": 1798419300,
-      "o": 1.279034,
-      "h": 1.279476,
-      "l": 1.279034,
-      "c": 1.279378
-    },
-    {
-      "t": 1798419600,
-      "o": 1.279312,
-      "h": 1.279312,
-      "l": 1.278903,
-      "c": 1.278903
-    },
-    {
-      "t": 1798419900,
-      "o": 1.278887,
-      "h": 1.27905,
-      "l": 1.278854,
-      "c": 1.278854
-    },
-    {
-      "t": 1798420200,
-      "o": 1.27856,
-      "h": 1.278625,
-      "l": 1.278347,
-      "c": 1.278625
-    },
-    {
-      "t": 1798420500,
-      "o": 1.278511,
-      "h": 1.278543,
-      "l": 1.27838,
-      "c": 1.27838
-    },
-    {
-      "t": 1798420800,
-      "o": 1.278462,
-      "h": 1.278527,
-      "l": 1.27838,
-      "c": 1.27838
-    },
-    {
-      "t": 1798421100,
-      "o": 1.27838,
-      "h": 1.278821,
-      "l": 1.27838,
-      "c": 1.278707
-    },
-    {
-      "t": 1798421400,
-      "o": 1.278543,
-      "h": 1.278838,
-      "l": 1.278543,
-      "c": 1.278838
-    },
-    {
-      "t": 1798421700,
-      "o": 1.278691,
-      "h": 1.278772,
-      "l": 1.278331,
-      "c": 1.278331
-    },
-    {
-      "t": 1798422000,
-      "o": 1.278266,
-      "h": 1.278266,
-      "l": 1.277808,
-      "c": 1.277874
-    },
-    {
-      "t": 1798422300,
-      "o": 1.277759,
-      "h": 1.277759,
-      "l": 1.277139,
-      "c": 1.277139
-    },
-    {
-      "t": 1798422600,
-      "o": 1.277139,
-      "h": 1.277302,
-      "l": 1.277139,
-      "c": 1.277139
-    },
-    {
-      "t": 1798422900,
-      "o": 1.277205,
-      "h": 1.277351,
-      "l": 1.276992,
-      "c": 1.277286
-    },
-    {
-      "t": 1798423200,
-      "o": 1.277253,
-      "h": 1.277384,
-      "l": 1.277041,
-      "c": 1.277139
-    },
-    {
-      "t": 1798423500,
-      "o": 1.277368,
-      "h": 1.277368,
-      "l": 1.277253,
-      "c": 1.277286
-    },
-    {
-      "t": 1798423800,
-      "o": 1.277253,
-      "h": 1.277319,
-      "l": 1.277139,
-      "c": 1.277139
-    },
-    {
-      "t": 1798424100,
-      "o": 1.277139,
-      "h": 1.277172,
-      "l": 1.276976,
-      "c": 1.27709
-    },
-    {
-      "t": 1798424400,
-      "o": 1.277025,
-      "h": 1.277221,
-      "l": 1.277025,
-      "c": 1.277156
-    },
-    {
-      "t": 1798424700,
-      "o": 1.277351,
-      "h": 1.277498,
-      "l": 1.277351,
-      "c": 1.277368
-    },
-    {
-      "t": 1798425000,
-      "o": 1.277433,
-      "h": 1.277433,
-      "l": 1.277107,
-      "c": 1.277156
-    },
     {
       "t": 1798425300,
       "o": 1.277074,
@@ -4468,14 +3995,406 @@
       "o": 1.273091,
       "h": 1.273172,
       "l": 1.273091,
-      "c": 1.273156
+      "c": 1.273172
     },
     {
-      "t": 1798580985,
+      "t": 1798581000,
+      "o": 1.273107,
+      "h": 1.273188,
+      "l": 1.273042,
+      "c": 1.273042
+    },
+    {
+      "t": 1798581300,
+      "o": 1.273107,
+      "h": 1.273107,
+      "l": 1.273026,
+      "c": 1.273075
+    },
+    {
+      "t": 1798581600,
+      "o": 1.274113,
+      "h": 1.274145,
+      "l": 1.274031,
+      "c": 1.274113
+    },
+    {
+      "t": 1798581900,
+      "o": 1.274161,
+      "h": 1.274194,
+      "l": 1.274129,
+      "c": 1.274194
+    },
+    {
+      "t": 1798582200,
+      "o": 1.274048,
+      "h": 1.274113,
+      "l": 1.274048,
+      "c": 1.27408
+    },
+    {
+      "t": 1798582500,
+      "o": 1.274064,
+      "h": 1.27421,
+      "l": 1.274064,
+      "c": 1.27421
+    },
+    {
+      "t": 1798582800,
+      "o": 1.274291,
+      "h": 1.274389,
+      "l": 1.273512,
+      "c": 1.273577
+    },
+    {
+      "t": 1798583100,
+      "o": 1.273528,
+      "h": 1.273626,
+      "l": 1.273528,
+      "c": 1.273528
+    },
+    {
+      "t": 1798583400,
+      "o": 1.27348,
+      "h": 1.27348,
+      "l": 1.273431,
+      "c": 1.273431
+    },
+    {
+      "t": 1798583700,
+      "o": 1.273512,
+      "h": 1.27361,
+      "l": 1.273463,
+      "c": 1.27361
+    },
+    {
+      "t": 1798584000,
+      "o": 1.273561,
+      "h": 1.273593,
+      "l": 1.273545,
+      "c": 1.273577
+    },
+    {
+      "t": 1798584300,
+      "o": 1.273512,
+      "h": 1.273577,
+      "l": 1.27335,
+      "c": 1.273561
+    },
+    {
+      "t": 1798584600,
+      "o": 1.273383,
+      "h": 1.273512,
+      "l": 1.273269,
+      "c": 1.273269
+    },
+    {
+      "t": 1798584900,
+      "o": 1.273399,
+      "h": 1.273399,
+      "l": 1.273026,
+      "c": 1.273026
+    },
+    {
+      "t": 1798585200,
+      "o": 1.273172,
+      "h": 1.27322,
+      "l": 1.273091,
+      "c": 1.273204
+    },
+    {
+      "t": 1798585500,
+      "o": 1.273123,
+      "h": 1.273123,
+      "l": 1.273058,
+      "c": 1.273075
+    },
+    {
+      "t": 1798585800,
+      "o": 1.27301,
+      "h": 1.273026,
+      "l": 1.272831,
+      "c": 1.272831
+    },
+    {
+      "t": 1798586100,
+      "o": 1.272945,
+      "h": 1.273042,
+      "l": 1.272896,
+      "c": 1.273042
+    },
+    {
+      "t": 1798586400,
+      "o": 1.27301,
+      "h": 1.273107,
+      "l": 1.27301,
+      "c": 1.273058
+    },
+    {
+      "t": 1798586700,
+      "o": 1.273091,
+      "h": 1.273237,
+      "l": 1.273091,
+      "c": 1.273172
+    },
+    {
+      "t": 1798587000,
+      "o": 1.273188,
+      "h": 1.273204,
+      "l": 1.273107,
+      "c": 1.273204
+    },
+    {
+      "t": 1798587300,
+      "o": 1.273253,
+      "h": 1.273253,
+      "l": 1.273188,
+      "c": 1.273204
+    },
+    {
+      "t": 1798587600,
+      "o": 1.273139,
+      "h": 1.273237,
+      "l": 1.273091,
+      "c": 1.273188
+    },
+    {
+      "t": 1798587900,
+      "o": 1.273139,
+      "h": 1.273172,
+      "l": 1.273107,
+      "c": 1.273172
+    },
+    {
+      "t": 1798588200,
+      "o": 1.273172,
+      "h": 1.273188,
+      "l": 1.273123,
+      "c": 1.273188
+    },
+    {
+      "t": 1798588500,
+      "o": 1.273188,
+      "h": 1.273204,
+      "l": 1.273139,
+      "c": 1.273139
+    },
+    {
+      "t": 1798588800,
+      "o": 1.273058,
+      "h": 1.273058,
+      "l": 1.27288,
+      "c": 1.272929
+    },
+    {
+      "t": 1798589100,
+      "o": 1.272912,
+      "h": 1.272977,
+      "l": 1.272831,
+      "c": 1.272929
+    },
+    {
+      "t": 1798589400,
+      "o": 1.272945,
+      "h": 1.272945,
+      "l": 1.272734,
+      "c": 1.272734
+    },
+    {
+      "t": 1798589700,
+      "o": 1.272653,
+      "h": 1.27288,
+      "l": 1.272653,
+      "c": 1.27288
+    },
+    {
+      "t": 1798590000,
+      "o": 1.272864,
+      "h": 1.273107,
+      "l": 1.272864,
+      "c": 1.273091
+    },
+    {
+      "t": 1798590300,
+      "o": 1.273042,
+      "h": 1.273139,
+      "l": 1.273042,
+      "c": 1.273042
+    },
+    {
+      "t": 1798590600,
+      "o": 1.273058,
+      "h": 1.273334,
+      "l": 1.273058,
+      "c": 1.273269
+    },
+    {
+      "t": 1798590900,
+      "o": 1.273237,
+      "h": 1.273269,
+      "l": 1.273237,
+      "c": 1.273269
+    },
+    {
+      "t": 1798591200,
+      "o": 1.273139,
+      "h": 1.27322,
+      "l": 1.273139,
+      "c": 1.273204
+    },
+    {
+      "t": 1798591500,
+      "o": 1.273269,
+      "h": 1.27348,
+      "l": 1.273269,
+      "c": 1.273366
+    },
+    {
+      "t": 1798591800,
+      "o": 1.27348,
+      "h": 1.273561,
+      "l": 1.273463,
+      "c": 1.273561
+    },
+    {
+      "t": 1798592100,
+      "o": 1.273463,
+      "h": 1.273642,
+      "l": 1.273463,
+      "c": 1.27348
+    },
+    {
+      "t": 1798592400,
+      "o": 1.273318,
+      "h": 1.273383,
+      "l": 1.273204,
+      "c": 1.273285
+    },
+    {
+      "t": 1798592700,
+      "o": 1.273334,
+      "h": 1.273334,
+      "l": 1.27301,
+      "c": 1.27301
+    },
+    {
+      "t": 1798593000,
+      "o": 1.273026,
+      "h": 1.273026,
+      "l": 1.272896,
+      "c": 1.272896
+    },
+    {
+      "t": 1798593300,
+      "o": 1.273139,
+      "h": 1.27335,
+      "l": 1.273123,
+      "c": 1.273123
+    },
+    {
+      "t": 1798593600,
+      "o": 1.273026,
+      "h": 1.273107,
+      "l": 1.272864,
+      "c": 1.272864
+    },
+    {
+      "t": 1798593900,
+      "o": 1.272929,
+      "h": 1.272929,
+      "l": 1.272232,
+      "c": 1.272378
+    },
+    {
+      "t": 1798594200,
+      "o": 1.272426,
+      "h": 1.272524,
+      "l": 1.272394,
+      "c": 1.272524
+    },
+    {
+      "t": 1798594500,
+      "o": 1.27254,
+      "h": 1.272686,
+      "l": 1.27241,
+      "c": 1.272653
+    },
+    {
+      "t": 1798594800,
+      "o": 1.272508,
+      "h": 1.272556,
+      "l": 1.272394,
+      "c": 1.272394
+    },
+    {
+      "t": 1798595100,
+      "o": 1.272475,
+      "h": 1.272815,
+      "l": 1.272313,
+      "c": 1.272815
+    },
+    {
+      "t": 1798595400,
+      "o": 1.272815,
+      "h": 1.272912,
+      "l": 1.272718,
+      "c": 1.272831
+    },
+    {
+      "t": 1798595700,
+      "o": 1.272831,
+      "h": 1.272831,
+      "l": 1.272669,
+      "c": 1.272669
+    },
+    {
+      "t": 1798596000,
+      "o": 1.272848,
+      "h": 1.27301,
+      "l": 1.272848,
+      "c": 1.27301
+    },
+    {
+      "t": 1798596300,
+      "o": 1.273139,
+      "h": 1.273237,
+      "l": 1.272977,
+      "c": 1.272977
+    },
+    {
+      "t": 1798596600,
+      "o": 1.272977,
+      "h": 1.27322,
+      "l": 1.272977,
+      "c": 1.273204
+    },
+    {
+      "t": 1798596900,
+      "o": 1.273156,
+      "h": 1.273237,
+      "l": 1.273156,
+      "c": 1.273237
+    },
+    {
+      "t": 1798597200,
       "o": 1.273172,
       "h": 1.273172,
-      "l": 1.273172,
-      "c": 1.273172
+      "l": 1.272961,
+      "c": 1.272961
+    },
+    {
+      "t": 1798597500,
+      "o": 1.273139,
+      "h": 1.27322,
+      "l": 1.273139,
+      "c": 1.27322
+    },
+    {
+      "t": 1798597665,
+      "o": 1.273237,
+      "h": 1.273237,
+      "l": 1.273237,
+      "c": 1.273237
     }
   ],
   "calendar": [
@@ -4573,7 +4492,7 @@
       "title": "Crude Oil Inventories",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "-0.5M",
+      "forecast": "0.5M",
       "previous": "0.8M",
       "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
       "timeUtc": "2026-12-30T15:30:00+00:00",
@@ -4603,7 +4522,7 @@
       "title": "Natural Gas Storage",
       "currency": "USD",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-92B",
       "previous": "-101B",
       "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
       "timeUtc": "2026-12-31T15:30:00+00:00",
