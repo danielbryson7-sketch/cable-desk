@@ -1,7 +1,7 @@
 {
   "meta": {
     "symbol": "GBP/USD",
-    "updatedAt": "2026-12-31T12:57:00.776728-06:00",
+    "updatedAt": "2026-12-31T18:11:33.844530-06:00",
     "timezone": "America/Chicago",
     "priceSource": "Yahoo Finance indicative GBPUSD=X",
     "calendarSource": "Forex Factory public weekly calendar",
@@ -9,8 +9,8 @@
     "checkpoint": "refresh"
   },
   "quote": {
-    "price": 1.267379,
-    "asOf": 1798743405
+    "price": 1.267716,
+    "asOf": 1798756184
   },
   "previousMonth": {
     "start": "2026-11-01",
@@ -51,25 +51,25 @@
     "direction": "bullish"
   },
   "fourHour": {
-    "start": "2026-12-31T08:00:00-05:00",
-    "end": "2026-12-31T12:00:00-05:00",
-    "open": 1.271456,
-    "high": 1.271488,
-    "low": 1.267716,
-    "close": 1.268713,
-    "midpoint": 1.269602,
-    "rangePips": 37.7,
+    "start": "2026-12-31T12:00:00-05:00",
+    "end": "2026-12-31T16:00:00-05:00",
+    "open": 1.268681,
+    "high": 1.268987,
+    "low": 1.266801,
+    "close": 1.267331,
+    "midpoint": 1.267894,
+    "rangePips": 21.9,
     "direction": "bearish"
   },
   "oneHour": {
-    "start": "2026-12-31T17:00:00+00:00",
-    "end": "2026-12-31T18:00:00+00:00",
-    "open": 1.268681,
-    "high": 1.268987,
-    "low": 1.267202,
-    "close": 1.267861,
-    "midpoint": 1.268095,
-    "rangePips": 17.9,
+    "start": "2026-12-31T22:29:44+00:00",
+    "end": "2026-12-31T23:29:44+00:00",
+    "open": 1.267716,
+    "high": 1.267716,
+    "low": 1.267716,
+    "close": 1.267716,
+    "midpoint": 1.267716,
+    "rangePips": 0.0,
     "direction": "bearish"
   },
   "bias": {
@@ -109,15 +109,15 @@
         "label": "Completed 4H",
         "direction": "bearish",
         "weight": 2,
-        "range": "1.2677\u20131.2715",
-        "close": 1.268713
+        "range": "1.2668\u20131.2690",
+        "close": 1.267331
       },
       {
         "label": "Completed 1H",
         "direction": "bearish",
         "weight": 1,
-        "range": "1.2672\u20131.2690",
-        "close": 1.267861
+        "range": "1.2677\u20131.2677",
+        "close": 1.267716
       }
     ],
     "todayEventCount": 2,
@@ -207,7 +207,7 @@
     "levelCount": {
       "label": "Level 1 drop",
       "direction": "below",
-      "distancePips": 13.3,
+      "distancePips": 10.0,
       "bandPips": 25,
       "note": "Mechanical observation bands, not an assertion that price must reverse at Level 3."
     },
@@ -217,17 +217,17 @@
       "usedPercent": 114.2
     },
     "emas": {
-      "ema13": 1.267431,
-      "ema50": 1.268331,
-      "mayo200": 1.269612,
+      "ema13": 1.26744,
+      "ema50": 1.268109,
+      "mayo200": 1.269464,
       "alignment": "bearish",
-      "mayoDistancePips": -22.3,
+      "mayoDistancePips": -17.5,
       "recentMayoTouch": false
     },
     "tdiProxy": {
-      "rsi13": 42.7,
-      "signal2": 44.0,
-      "state": "bearish",
+      "rsi13": 53.5,
+      "signal2": 47.4,
+      "state": "bullish",
       "note": "Transparent RSI-13 / 2-period signal proxy; not a proprietary TDI feed."
     },
     "railroadTracks": {
@@ -239,11 +239,11 @@
   "dayStory": {
     "status": "live",
     "headline": "Sell-side delivery is holding below Asia",
-    "summary": "From the Asian open, GBP/USD is -25.4 pips. From the midnight open, it is -24.0 pips and currently sits below the Asian low. The live ICT reading is bearish; the BTMM scanner shows half batman (forming).",
-    "asOf": "2026-12-31T13:56:45-05:00",
+    "summary": "From the Asian open, GBP/USD is -22.1 pips. From the midnight open, it is -20.6 pips and currently sits below the Asian low. The live ICT reading is bearish; the BTMM scanner shows half batman (forming).",
+    "asOf": "2026-12-31T17:29:44-05:00",
     "metrics": {
-      "sinceAsiaPips": -25.4,
-      "sinceMidnightPips": -24.0,
+      "sinceAsiaPips": -22.1,
+      "sinceMidnightPips": -20.6,
       "high": 1.272734,
       "highAt": "2026-12-31T04:50:00-05:00",
       "low": 1.266288,
@@ -314,14 +314,14 @@
       {
         "title": "After New York AM",
         "time": "10:00\u201316:00 NY",
-        "status": "live",
+        "status": "complete",
         "open": 1.269728,
         "high": 1.270793,
         "low": 1.266801,
-        "close": 1.267379,
+        "close": 1.267331,
         "rangePips": 39.9,
-        "movePips": -23.5,
-        "text": "Price fell 23.5 pips from 1.2697 to 1.2674; the phase covered 39.9 pips. It traded through Asian high and Asian low. It ended below the Asian low."
+        "movePips": -24.0,
+        "text": "Price fell 24.0 pips from 1.2697 to 1.2673; the phase covered 39.9 pips. It traded through Asian high and Asian low. It ended below the Asian low."
       }
     ],
     "method": "Deterministic five-minute candle summary from 20:00 New York through the latest available candle; no AI generation is used during refreshes."
@@ -425,75 +425,26 @@
     {
       "key": "EMA13",
       "label": "BTMM fast EMA",
-      "price": 1.267431,
+      "price": 1.26744,
       "side": "buy",
       "group": "btmm"
     },
     {
       "key": "EMA50",
       "label": "BTMM 50 EMA",
-      "price": 1.268331,
+      "price": 1.268109,
       "side": "mid",
       "group": "btmm"
     },
     {
       "key": "MAYO",
       "label": "BTMM 200 EMA",
-      "price": 1.269612,
+      "price": 1.269464,
       "side": "open",
       "group": "btmm"
     }
   ],
   "candles": [
-    {
-      "t": 1798571100,
-      "o": 1.273058,
-      "h": 1.273269,
-      "l": 1.272929,
-      "c": 1.273269
-    },
-    {
-      "t": 1798571400,
-      "o": 1.273188,
-      "h": 1.27322,
-      "l": 1.273156,
-      "c": 1.273156
-    },
-    {
-      "t": 1798571700,
-      "o": 1.273107,
-      "h": 1.273107,
-      "l": 1.272993,
-      "c": 1.273042
-    },
-    {
-      "t": 1798572000,
-      "o": 1.27301,
-      "h": 1.27301,
-      "l": 1.27288,
-      "c": 1.27288
-    },
-    {
-      "t": 1798572300,
-      "o": 1.27275,
-      "h": 1.27275,
-      "l": 1.272556,
-      "c": 1.272556
-    },
-    {
-      "t": 1798572600,
-      "o": 1.272637,
-      "h": 1.272767,
-      "l": 1.272637,
-      "c": 1.272767
-    },
-    {
-      "t": 1798572900,
-      "o": 1.272848,
-      "h": 1.27288,
-      "l": 1.272491,
-      "c": 1.272702
-    },
     {
       "t": 1798573200,
       "o": 1.272588,
@@ -4467,15 +4418,64 @@
       "t": 1798743300,
       "o": 1.267524,
       "h": 1.267524,
-      "l": 1.267524,
-      "c": 1.267524
+      "l": 1.267347,
+      "c": 1.267347
     },
     {
-      "t": 1798743405,
+      "t": 1798743600,
+      "o": 1.267315,
+      "h": 1.267347,
+      "l": 1.267218,
+      "c": 1.267331
+    },
+    {
+      "t": 1798743900,
       "o": 1.267379,
-      "h": 1.267379,
+      "h": 1.267732,
       "l": 1.267379,
-      "c": 1.267379
+      "c": 1.267459
+    },
+    {
+      "t": 1798744200,
+      "o": 1.267411,
+      "h": 1.267556,
+      "l": 1.267411,
+      "c": 1.267459
+    },
+    {
+      "t": 1798744500,
+      "o": 1.267427,
+      "h": 1.267491,
+      "l": 1.267379,
+      "c": 1.267443
+    },
+    {
+      "t": 1798744800,
+      "o": 1.267524,
+      "h": 1.267524,
+      "l": 1.267395,
+      "c": 1.267395
+    },
+    {
+      "t": 1798745100,
+      "o": 1.267475,
+      "h": 1.267475,
+      "l": 1.267331,
+      "c": 1.267331
+    },
+    {
+      "t": 1798745400,
+      "o": 1.267331,
+      "h": 1.267331,
+      "l": 1.267331,
+      "c": 1.267331
+    },
+    {
+      "t": 1798756184,
+      "o": 1.267716,
+      "h": 1.267716,
+      "l": 1.267716,
+      "c": 1.267716
     }
   ],
   "calendar": [
